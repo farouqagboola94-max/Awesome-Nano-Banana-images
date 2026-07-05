@@ -1,0 +1,2458 @@
+[
+  {
+    "id": 1,
+    "section": "🍌 Nano Banana Pro Examples",
+    "title": "Ukiyoe Flash Card",
+    "source_url": "https://x.com/MANISH1027512/status/1992529793519120763",
+    "author": "MANISH1027512",
+    "author_url": "https://x.com/MANISH1027512",
+    "images": [
+      {
+        "src": "images/pro_case1/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Core Instruction: A Japanese Ukiyoe style collectible trading card design, vertical composition. The illustration style needs to closely mimic the visual aesthetics of \"Demon Slayer\", features include: ink outlines with varying thickness, traditional woodblock print color schemes, and dramatic dynamic composition.\n\nSubject Description: The card protagonist is {Character Name} (Title: {Hashira Name/Title}), in a dynamic fighting pose, holding {Weapon Description}. The character is performing {Breathing Style Move Name}, surrounded by {Visual Effect Description} (e.g., giant flames / water dragon / whirlwind), these effects need to be presented in Traditional Japanese Sumi-e style.\n\nBackground and Material: The background needs to blend textured Holographic Foil effect, shimmering beneath the traditional ink elements.\n\nBorder: The image should have a decorative border composed of Traditional Japanese Patterns (such as Seigaiha or Asanoha). At the bottom, there is a stylized banner with \"{Japanese Kanji Name}\" written in ancient Japanese calligraphy."
+  },
+  {
+    "id": 2,
+    "section": "🍌 Nano Banana Pro Examples",
+    "title": "Generate Image from Coordinates",
+    "source_url": "https://x.com/TechieBySA/status/1992947742948442516?s=20",
+    "author": "TechieBySA",
+    "author_url": "https://x.com/TechieBySA",
+    "images": [
+      {
+        "src": "images/pro_case2/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Create an image at 40.7128° N, 74.0060° W, on September 11, 2001, at 08:46"
+  },
+  {
+    "id": 3,
+    "section": "🍌 Nano Banana Pro Examples",
+    "title": "Character Cloning",
+    "source_url": "https://x.com/tapehead_Lab/status/1991805336274055588?s=20",
+    "author": "tapehead_Lab",
+    "author_url": "https://x.com/tapehead_Lab",
+    "images": [
+      {
+        "src": "images/pro_case3/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Based on the uploaded reference character, shoot a real-life scene in a spacious Tokyo girl's apartment—a bright, lived-in studio, spatial proportions close to 1LDK. The room should contain white walls, warm wooden floors, beige curtains, a low bed with soft bedding, a desk with cosmetics, bookshelves, plants, a standing mirror, a rug, scattered personal items, and a compact kitchen area at the back of the room. The room must have strong depth of field, with distinct foreground, middle ground, and deep background layers.\n\nPlace about thirty characters identical to the reference character (face, hairstyle, clothing all identical to the reference character) in the room, each in a different action or interaction state. Adjust the distance, scale, height, and visibility between characters to make the room density look natural.\n\nForeground (very close to the lens/partially occluded):\n\n- A person walking past the lens, slightly out of focus\n\n- A hand or shoulder entering the frame\n\n- One person approaching the lens\n\n- One person half-hidden behind a large plant\n\n- One person sitting directly in front, tying hair\n\n- One person kneeling by the table organizing items\n\nMiddle ground (main room area):\n\n- One person stretching by the bed\n\n- One person sitting on the bed checking phone\n\n- One person lying on the bed\n\n- One person reaching under the bed\n\n- One person organizing cosmetics on the table\n\n- One person flipping through books on the bookshelf\n\n- One person standing in front of the mirror\n\n- One person squatting on the rug\n\n- One person leaning against the wall\n\n- One person looking out the window\n\n- One person adjusting curtains\n\n- One person carrying clothes\n\n- One person drinking water from a cup\n\n- One person arranging pillows\n\n- One person sitting on the floor eating snacks\n\n- One person doing a small jump or motion blur action\n\n- One person moving a small chair\n\nBackground (deep depth/near kitchen and... corridor):\n\n- One person standing by the stove drinking water\n\n- One person opening the cupboard\n\n- One person sitting on a stool\n\n- One person leaning against the doorway\n\n- One person walking towards the corridor\n\n- One person's silhouette partially blocked by the refrigerator\n\n- One person reaching for a high shelf\n\n- One person standing far in the entrance area\n\n- One person faintly visible through the corridor frame\n\n- One person sitting on the floor near the kitchen rug\n\nEnsure strong layering occlusion: foreground figures partially obscure middle ground figures, background figures appear smaller and present natural perspective falloff. Naturally scatter the thirty figures, avoiding symmetry or grid alignment. All figures use soft natural daylight lighting to ensure perfect blending with the environment.\n\nPlace the figures in a real-life background matching the illustration pose and composition, while faithfully retaining the illustration's texture and style. Use realistic lighting, depth of field, and subtle camera effects to make the illustration seamlessly connect with the real environment."
+  },
+  {
+    "id": 4,
+    "section": "🍌 Nano Banana Pro Examples",
+    "title": "Generate Flowchart from Document",
+    "source_url": "https://x.com/anderssandberg/status/1992259420118724677?s=20",
+    "author": "anderssandberg",
+    "author_url": "https://x.com/anderssandberg",
+    "images": [
+      {
+        "src": "images/pro_case4/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "The diagram illustrates the process of constructing a Dyson swarm based on the paper Armstrong, S., & Sandberg, A. (2013). Eternity in six hours: Intergalactic spreading of intelligent life and sharpening the Fermi paradox. Acta Astronautica, 89, 1-13."
+  },
+  {
+    "id": 5,
+    "section": "🍌 Nano Banana Pro Examples",
+    "title": "Create PPT from Article",
+    "source_url": "https://x.com/op7418/status/1993159387796718006?s=20",
+    "author": "op7418",
+    "author_url": "https://x.com/op7418",
+    "images": [
+      {
+        "src": "images/pro_case5/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Help me create a set of Chinese PPTs that middle school students can understand based on the article below.\n\nFirst write a PPT outline, planning the content of each PPT page.\n\nThen throw the content of each PPT page to Nana Banana pro to generate the corresponding PPT page, ensuring consistent style.\n\nThe specific style of the PPT should be \"Anthropic/Claude style\" \"Warm Academic Humanism\" design.\n\nBackground: Use warm beige/cream (# F3F0E9) as the base color, mimicking high-quality paper texture.\n\nFont: Use elegant Serif for titles, and modern Sans-serif for body text.\n\nColor Scheme: Main colors are Terracotta Red (# D67052) and Mustard Yellow (# F0B857), with Dark Navy Blue as accents. Avoid neon colors or pure black.\n\nVisual Elements: Use a typography-focused grid layout, illustration style should be abstract, organic black hand-drawn line art, placed on solid Terracotta Red blocks, some key information uses card layout.\n\nCharts: Flat, minimalist bar charts, emphasizing data contrast, removing excess borders.\n\nBoth text and images are generated by Nano Banana Pro, also do not turn the PPT into a single image, one image per page.\n\nArticle content is: []"
+  },
+  {
+    "id": 6,
+    "section": "🍌 Nano Banana Pro Examples",
+    "title": "Character Deconstruction",
+    "source_url": "https://x.com/cheerselflin/status/1992877077570453712?s=20",
+    "author": "cheerselflin",
+    "author_url": "https://x.com/cheerselflin",
+    "images": [
+      {
+        "src": "images/pro_case6/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Hand-drawn style fashion concept breakdown diagram.\n\nCenter: A full-body shot of a stylish, confident, slightly sexy (but not explicit) female character, with a natural and energetic pose.\n\nSurrounding: Structured layout of her key elements:\n\n• Clothing layers—showing coat, underwear, leggings (lace, tulle material), shapewear, and zooming in on detail patterns.\n\n• Expression sheet—3-4 facial expressions (neutral, shy, surprised, focused).\n\n• Close-up shots—fabric fold textures, skin details, hand gestures.\n\n• Lifestyle and accessories—opened handbag containing daily items: lipstick, perfume, compact powder, hand cream, diary, health supplements.\n\n• Material annotations—handwritten style notes next to each item (e.g., \"soft lace\", \"matte leather\", \"shade #520\").\n\nBackground: Soft beige or parchment texture, creating a design sketch atmosphere.\n\nLighting: Clean and soft shadows, making the image integrated.\n\nOutput: 4K HD 2D illustration, combining sexiness and fashion sense.\n\nLanguage: Chinese and English labels."
+  },
+  {
+    "id": 7,
+    "section": "🍌 Nano Banana Pro Examples",
+    "title": "Behind the Scenes of Item Creation",
+    "source_url": "https://x.com/ZHO_ZHO_ZHO/status/1992607074199777522?s=20",
+    "author": "ZHO_ZHO_ZHO",
+    "author_url": "https://x.com/ZHO_ZHO_ZHO",
+    "images": [
+      {
+        "src": "images/pro_case7/case.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "I want to see how this was made"
+  },
+  {
+    "id": 8,
+    "section": "🍌 Nano Banana Pro Examples",
+    "title": "Children's Literacy Newsletter",
+    "source_url": "https://x.com/lxfater/status/1993238777033105634?s=20",
+    "author": "lxfater",
+    "author_url": "https://x.com/lxfater",
+    "images": [
+      {
+        "src": "images/pro_case8/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Please generate a children's literacy newsletter \"Amusement Park\", vertical A4, learning newsletter layout, suitable for 5–9 year old children to recognize words and identify objects from pictures.\n1. Newsletter Title Area (Top)\nTop center large title: \"Amusement Park Literacy Newsletter\"\nStyle: Cross newsletter / Children's learning paper feel\nText requirements: Large, eye-catching, cartoon handwritten font, colorful outline\nDecoration: Add sticker-style decorations related to Amusement Park around it, bright colors\n2. Newsletter Body (Middle Main Image)\nCenter of the picture is a Cartoon Illustration style \"Amusement Park\" scene:\nOverall atmosphere: Bright, warm, positive\nComposition: Object boundaries are clear, easy to correspond to text, not too crowded.\nScene Zoning and Core Content\nCore Area A (Main Objects): Show the core activities of the Amusement Park (children playing on rides).\nCore Area B (Supporting Facilities): Show related tools or items (ticket booth, snacks, signage).\nCore Area C (Environmental Background): Reflect environmental features (entrance, road signs, colorful flags, green space, etc.).\nTheme Characters\nRole: 1 cute cartoon character (Identity: Amusement Park staff/visitor child both ok).\nAction: Interacting naturally with the scene (e.g., smiling and pointing the way, waving welcome, playing with children).\n3. Must-Draw Objects and Literacy List (Generated Content)\nPlease be sure to clearly draw the following objects in the picture and reserve space for labels:\n1. Core Roles and Facilities:\ngōng zuò rén yuán Staff\nshòu piào chù Ticket Booth\nguò shān chē Roller Coaster\nmó tiān lún Ferris Wheel\nxuán zhuǎn mǎ Merry-Go-Round\n2. Common Items/Tools:\npiào Ticket\nqì qiú Balloon\nbīng jī líng Ice Cream\nbào mǐ huā Popcorn\ntáng hú lu Tanghulu\nmiàn jù Mask\nwán jù Toy\nxiǎo qí zi Small Flag\n3. Environment and Decoration:\nrù kǒu Entrance\nchū kǒu Exit\nzhǐ shì pái Signpost\ncǎi qí Colorful Flags\nguǎng chǎng Square\n(Note: The number of objects in the picture is not limited to this, but the above list must be the focus of depiction; total 18 typical nouns, suitable for 5–9 year old children literacy.)\n4. Literacy Annotation Rules\nLabel the above list of objects with Chinese literacy labels:\nFormat: Two-line system (first line Pinyin with tones, second line Simplified Chinese characters).\nStyle: Colorful small sticker style, white background with black text or dark text, clearly readable.\nLayout: Labels close to corresponding objects, not blocking the subject.\n5. Art Style Parameters\nStyle: Children's picture book style + Literacy newsletter style\nColor: High Saturation, Warm Tone\nQuality: 8k resolution, high detail, vector illustration style, clean lines."
+  },
+  {
+    "id": 9,
+    "section": "🍌 Nano Banana Pro Examples",
+    "title": "Generate Material Texture",
+    "source_url": "https://x.com/someidesign/status/1992633404186316906?s=20",
+    "author": "someidesign",
+    "author_url": "https://x.com/someidesign",
+    "images": [
+      {
+        "src": "images/pro_case9/case.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Can you help me generate a decorative atlas using the texture of this building?"
+  },
+  {
+    "id": 10,
+    "section": "🍌 Nano Banana Pro Examples",
+    "title": "Add Giant Creature to City Image",
+    "source_url": "https://x.com/AI_GIRL_DESIGN/status/1993244246225392089?s=20",
+    "author": "AI_GIRL_DESIGN",
+    "author_url": "https://x.com/ai_girl_design",
+    "images": [
+      {
+        "src": "images/pro_case10/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Use the uploaded city photo as the base map. Do not change the real buildings, streets, vehicles or people in the photo. Maintain the authenticity of the photo. Add a very huge, stylized illustration creature in the sky above and behind the buildings, as if it is overlooking the entire city. The creature should be drawn in a flat graphic style, with clear outlines, and use limited neon colors (such as soft neon green, neon yellow and lime green), similar to murals or poster illustrations.\nCreature Design:\n- Fantasy whimsical world, not horror or violent\n- Composed of layered shapes, scales, hair or floral patterns\n- Long arms or hair hanging beside the buildings\n- Huge horns or other peculiar features clearly visible against the sky\nFusion with photo:\n- Place the creature behind the edge of the building, making part of its body appear behind the edge of the building, pay attention to perspective relationship\n- Use correct overlapping methods: building edge in front, creature behind, making it blend into the scene\n- If necessary, add very soft shadows or color reflections on the surface of nearby buildings, but keep it subtle\n- Maintain the original brightness of the sky, making the illustration clearly stand out\nOptional:\n- Add some small, simple illustration figures (flat, minimalist style) on the street, such as walking a dog or crossing the road, but do not block real people.\nOverall atmosphere: Dreamy surreal city scene, a huge, friendly illustration creature appears above realistic buildings, combining real photos with simple modern illustrations."
+  },
+  {
+    "id": 11,
+    "section": "🍌 Nano Banana Pro Examples",
+    "title": "Toy Disassembly Display",
+    "source_url": "https://x.com/ZeroZ_JQ/status/1992881685978059235?s=20",
+    "author": "ZeroZ_JQ",
+    "author_url": "https://x.com/ZeroZ_JQ",
+    "images": [
+      {
+        "src": "images/pro_case11/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "There is only one [Astro Boy] toy on the table. The toy is displayed split in half, left and right. The left half of the toy is the normal toy image, and the right half is a transparent shell, clearly showing the internal structure inside, with white lines pointing out what each part is. On the desktop, bright background, blurred table. The left side shows this half-transparent half-solid toy, and the right side of the picture shows parameters pointed out by various lines."
+  },
+  {
+    "id": 12,
+    "section": "🍌 Nano Banana Pro Examples",
+    "title": "Fluffy Plush Toy",
+    "source_url": "https://x.com/toolfolio/status/1992847853212012705?s=20",
+    "author": "toolfolio",
+    "author_url": "https://x.com/toolfolio",
+    "images": [
+      {
+        "src": "images/pro_case12/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Convert a simple flat vector logo into a soft, fluffy 3D object. Use original colors. The object is completely covered in fur, with hyper-realistic fur texture and soft shadows. It is located in the center of a clean light gray background, floating gently in the air. The style is surreal, tactile and modern, creating a comfortable and playful feeling. Use studio lighting and high-resolution rendering."
+  },
+  {
+    "id": 13,
+    "section": "🍌 Nano Banana Pro Examples",
+    "title": "Crystal Texture Emoji",
+    "source_url": "https://x.com/ZHO_ZHO_ZHO/status/1992891830208508130?s=20",
+    "author": "ZHO_ZHO_ZHO",
+    "author_url": "https://x.com/ZHO_ZHO_ZHO",
+    "images": [
+      {
+        "src": "images/pro_case13/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "A photorealistic, highly detailed image featuring [a 3D Polaroid camera] rendered in clear, highly polished transparent glass or crystal material. [The body has distinct thickness and dimensional depth, the iconic shape of a classic Polaroid camera—boxy body, front lens, top viewfinder, front shutter button, and bottom film slot—all presented in simplified yet extremely precise geometric structures, making it instantly recognizable without any patterns]. All edges are treated with rounded chamfers and smooth curved surfaces, creating elegant refraction effects under light. The camera is placed slightly tilted, as if floating above a clean, flawless, seamless pale beige or very light gray studio background.\n\nLighting is bright, clean professional studio light, focusing on highlighting the transparency, specular reflection and refraction characteristics of the glass material. Sharp and delicate highlights appear on the body chamfers, film slot edges and lens rings, highlighting the crystal texture and luxurious vision. Subtle refraction, light bending and local distortion effects are produced when light penetrates the interior of the glass body, especially obvious in the lens thickness variation area, inside the film slot and near the top viewfinder, greatly enhancing realism and visual impact. A soft, diffuse shadow falls below and slightly behind the camera, giving the picture a sense of groundedness without destroying the minimalist temperament.\n\nThe overall aesthetic style is minimalist, modern, and clean, presenting the visual effect of high-end product photography and concept art rendering. The focus of the picture is completely on the crystal clear material performance and classic geometric shape of the glass Polaroid camera. The image as a whole is high-key and shallow depth of field processing, keeping the Polaroid camera in absolute sharp focus, while the background is softly blurred, thereby maximizing the subject."
+  },
+  {
+    "id": 14,
+    "section": "🍌 Nano Banana Pro Examples",
+    "title": "Fluffy Inflatable Toy",
+    "source_url": "https://x.com/gizakdag/status/1992847853212012705?s=20",
+    "author": "gizakdag",
+    "author_url": "https://x.com/gizakdag",
+    "images": [
+      {
+        "src": "images/pro_case14/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Create a high-resolution 3D rendering of the logo in the attachment, the shape should be an inflatable fluffy object. The shape should appear soft and full, like a plush balloon or inflatable toy. Use a smooth matte texture and add subtle fabric folds and stitching to highlight the inflatable effect. The object should be slightly elastic, supplemented by soft shadows and lighting to enhance volume and realism. Place it on a simple background (light gray)."
+  },
+  {
+    "id": 15,
+    "section": "🍌 Nano Banana Pro Examples",
+    "title": "Hand-drawn Isometric View",
+    "source_url": "https://x.com/AmirMushich/status/1992704354990907793?s=20",
+    "author": "AmirMushich",
+    "author_url": "https://x.com/AmirMushich",
+    "images": [
+      {
+        "src": "images/pro_case15/input.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/pro_case15/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Draw a hand-drawn isometric diagram of this street"
+  },
+  {
+    "id": 16,
+    "section": "🍌 Nano Banana Pro Examples",
+    "title": "Reveal Behind-the-Scenes of Photo Creation",
+    "source_url": "https://x.com/icreatelife/status/1991945836914147524?s=20",
+    "author": "icreatelife",
+    "author_url": "https://x.com/icreatelife",
+    "images": [
+      {
+        "src": "images/pro_case16/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "I want to see the behind-the-scenes of this photo shoot and understand how it was born."
+  },
+  {
+    "id": 17,
+    "section": "🍌 Nano Banana Pro Examples",
+    "title": "Estimate Age from Face",
+    "source_url": "https://x.com/Samann_ai/status/1992901987805835279?s=20",
+    "author": "Samann_ai",
+    "author_url": "https://x.com/Samann_ai",
+    "images": [
+      {
+        "src": "images/pro_case17/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Create a hyper-realistic, high-resolution portrait infographic based on (your photo). Keep the identity, hairstyle, clothing, and natural skin tone of the person in (your photo) unchanged, and use a neutral studio background. Overlay a subtle semi-transparent facial analysis grid on the entire face, similar to a 3D facial scan grid: fine, soft white lines extending along the facial contours, slightly glossy but not obscuring skin details. Add a clear vertical red laser line on one side of the face, like a futuristic scanning effect. All analysis lines must be soft, concise, and elegant, like a beauty technology advertisement. Create a concise medical beauty infographic using global data percentages to evaluate 5 aging factors: 1. Fine lines and wrinkles; 2. Skin texture and elasticity; 3. Facial volume and sagging; 4. Signs of aging around eyes; 5. Skin tone and pigmentation: For each factor, place a small label with a thin line pointing to the corresponding facial area, and write a short title and a 0-100% actual percentage score (based on global data) next to it, for example: \"Fine lines and wrinkles - 18%\" \"Skin texture and elasticity - 72%\" \"Facial volume and sagging - 35%\" \"Signs of aging around eyes - 41%\" \"Skin tone and pigmentation - 63%\". Use concise, modern sans-serif fonts and small technical style text, similar to scientific facial analysis user interface. In the bottom center of the image, display the estimated real age based on the analysis in bold large characters, for example: \"Estimated Age: (random number based on facial analysis)\". Overall style: Futuristic AI-guided skincare analysis, minimalist, high-end editorial lighting, gender-neutral, suitable for any face."
+  },
+  {
+    "id": 18,
+    "section": "🍌 Nano Banana Pro Examples",
+    "title": "Historical Newspaper",
+    "source_url": "https://x.com/TechieBySA/status/1992901987805835279?s=20",
+    "author": "TechieBySA",
+    "author_url": "https://x.com/TechieBySA",
+    "images": [
+      {
+        "src": "images/pro_case18/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "A 1080x1080 pixel close-up photo, hands holding a white newspaper, shot downwards. The background is extremely blurred and dark, making the newspaper stand out clearly. The newspaper occupies most of the picture, and its content is legible. The eye-catching headline is \"[Headline]\". In the center of the picture is a large black and white photo of [Photo Description]. The caption has many columns and is legible. Each shot maintains the same style, composition, lighting, characters, blur effect, layout and newspaper design, only changing the headline and photo."
+  },
+  {
+    "id": 19,
+    "section": "🍌 Nano Banana Pro Examples",
+    "title": "Character Relationship Chart",
+    "source_url": "https://x.com/KanaWorks_AI/status/1993223720954155229?s=20",
+    "author": "KanaWorks_AI",
+    "author_url": "https://x.com/KanaWorks_AI",
+    "images": [
+      {
+        "src": "images/pro_case19/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "[Japanese Dating Sim Game] Character Relationship Chart. Includes character names, relationship arrows, affection levels, conflict points. [Romantic Comedy Style]. Total 7 characters."
+  },
+  {
+    "id": 20,
+    "section": "🍌 Nano Banana Pro Examples",
+    "title": "Otome Game Setting Collection",
+    "source_url": "https://x.com/KanaWorks_AI/status/1993489493756964978?s=20",
+    "author": "KanaWorks_AI",
+    "author_url": "https://x.com/KanaWorks_AI",
+    "images": [
+      {
+        "src": "images/pro_case20/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "A set of background information for setting the protagonist and supporting characters of an Otome game."
+  },
+  {
+    "id": 21,
+    "section": "🍌 Nano Banana Pro Examples",
+    "title": "Character Level Evolution",
+    "source_url": "https://x.com/KanaWorks_AI/status/1993191807157768597?s=20",
+    "author": "KanaWorks_AI",
+    "author_url": "https://x.com/KanaWorks_AI",
+    "images": [
+      {
+        "src": "images/pro_case21/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Game design illustration. Based on the reference image, create four versions of the character: beginner, intermediate, advanced, and elite. Each version should have a unique appearance and be arranged in order. Character name: [ A ]"
+  },
+  {
+    "id": 22,
+    "section": "🍌 Nano Banana Pro Examples",
+    "title": "Recursive Image",
+    "source_url": "https://x.com/goodside/status/1992038915881029641?s=20",
+    "author": "goodside",
+    "author_url": "https://x.com/goodside",
+    "images": [
+      {
+        "src": "images/pro_case22/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "An amateur photo from 1998, showing a middle-aged artist hand-copying an image from a computer screen onto a canvas with oil paint, but the image itself is a photo of the artist painting a recursive image."
+  },
+  {
+    "id": 23,
+    "section": "🍌 Nano Banana Pro Examples",
+    "title": "Multi-Character Crossover Comic",
+    "source_url": "https://x.com/canghecode/status/1992038915881029641?s=20",
+    "author": "canghecode",
+    "author_url": "https://x.com/canghecode",
+    "images": [
+      {
+        "src": "images/pro_case23/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Help me generate a collection story of female characters in anime, including Nami, Robin, Sakura, Hinata, and Rangiku Matsumoto, in the form of a color comic, requiring Chinese."
+  },
+  {
+    "id": 24,
+    "section": "🍌 Nano Banana Pro Examples",
+    "title": "Coloring Figure Garage Kit",
+    "source_url": "https://x.com/op7418/status/1991712969152164111?s=20",
+    "author": "op7418",
+    "author_url": "https://x.com/op7418",
+    "images": [
+      {
+        "src": "images/pro_case24/case.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Add texture and color to this garage kit, and change the surrounding environment to an environment that matches the character setting."
+  },
+  {
+    "id": 25,
+    "section": "🍌 Nano Banana Pro Examples",
+    "title": "Golden Quote Card",
+    "source_url": "https://x.com/stark_nico99/status/1991718646570426763?s=20",
+    "author": "stark_nico99",
+    "author_url": "https://x.com/stark_nico99",
+    "images": [
+      {
+        "src": "images/pro_case25/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "A wide celebrity quote card, brown background, serif light gold \"Stay Hungry, Stay Foolish\", small text \"——Steve Jobs\", a large faint quotation mark in front of the text, character portrait on the left, text on the right, text occupies 2/3 of the picture, character occupies 1/3, character has a gradient transition feeling."
+  },
+  {
+    "id": 26,
+    "section": "🍌 Nano Banana Pro Examples",
+    "title": "Qingming Shanghe Tu Style Image",
+    "source_url": "https://x.com/dotey/status/1992469131438719122?s=20",
+    "author": "dotey",
+    "author_url": "https://x.com/dotey",
+    "images": [
+      {
+        "src": "images/pro_case26/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "A magnificent, highly detailed traditional Chinese ink and color handscroll painting on ancient silk, perfectly mimicking the artistic style, brushwork, and scattered perspective of Zhang Zeduan's masterpiece \"Along the River During the Qingming Festival\".\nCenter Scene: Overlooking the bustling modern Chicago Riverwalk. The focus is the massive steel bascule bridge (DuSable Bridge/Michigan Avenue Bridge), with traffic, countless cars, yellow taxis, and Chicago Transit Authority (CTA) buses shuttling across, all depicted with precise traditional brushstrokes.\nEnvironmental Details: On the Chicago River below, modern architectural style cruise ships, water taxis, and kayaks shuttle back and forth. Skyscrapers of various styles line the riverbanks (resembling the Wrigley Building and Tribune Tower), painted using traditional \"Jiehua\" architectural painting techniques. Elevated railways and moving \"L\" trains are visible in the background.\nHuman Activity: The Riverwalk and sidewalks by the bridge are crowded with hundreds of small figures in modern casual wear. Some are jogging, some are taking photos with smartphones, some are queuing at street food stalls (hot dog stands), and some are walking dogs. The whole scene is rich in detail, slightly chaotic, and presented in soft retro earth tones."
+  },
+  {
+    "id": 27,
+    "section": "🍌 Nano Banana Pro Examples",
+    "title": "Movie Storyboard Creation",
+    "source_url": "https://x.com/jamesyeung18/status/1992597408128045462?s=20",
+    "author": "jamesyeung18",
+    "author_url": "https://x.com/jamesyeung18",
+    "images": [
+      {
+        "src": "images/pro_case27/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Use a widescreen panel to create a movie storyboard for the first page of \"1984\"."
+  },
+  {
+    "id": 28,
+    "section": "🍌 Nano Banana Pro Examples",
+    "title": "Blackboard Chalk Drawing",
+    "source_url": "https://x.com/TlanoAI/status/1991725762504724819?s=20",
+    "author": "TlanoAI",
+    "author_url": "https://x.com/TlanoAI",
+    "images": [
+      {
+        "src": "images/pro_case28/input.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/pro_case28/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Draw this illustration with colored chalk on a blackboard, the blackboard is shot from an angle, the scene is from a Japanese classroom, the blackboard is placed against the wall, the teacher's desk is in front, and \"Tiger is coming!\" is written in chalk next to the illustration."
+  },
+  {
+    "id": 29,
+    "section": "🍌 Nano Banana Pro Examples",
+    "title": "Miniature Self-Portrait",
+    "source_url": "https://x.com/TechieBySA/status/1992666519495410162?s=20",
+    "author": "TechieBySA",
+    "author_url": "https://x.com/TechieBySA",
+    "images": [
+      {
+        "src": "images/pro_case29/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Create a portrait depicting the person as an artist painting a miniature figure. The person is dressed in their most iconic outfit, looking confidently directly at the camera, holding a small paintbrush in one hand. A mini version of themselves is prominently placed on a clean workbench in front of them—make the figure slightly larger to be more visible than actual scale, thus standing out more. The figure is also wearing the same iconic outfit and striking an iconic pose. The painting supplies on the workbench are minimal to avoid clutter—only two or three small bottles of paint and a spare brush, keeping the focus on the person and the figure. Soft neutral white background, professional studio lighting, shallow depth of field. The composition highlights the person's facial expression looking at the camera and the figure they are painting. The style is clean and crisp, pursuing photorealistic effects, and details of both the person and the figure need to be highly restored."
+  },
+  {
+    "id": 30,
+    "section": "🍌 Nano Banana Pro Examples",
+    "title": "Generate Biography from Wikipedia",
+    "source_url": "https://x.com/chrisfirst/status/1991598396868817139?s=20",
+    "author": "chrisfirst",
+    "author_url": "https://x.com/chrisfirst",
+    "images": [
+      {
+        "src": "images/pro_case30/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Create an infographic about this person's life based on this article [Wikipedia Page]."
+  },
+  {
+    "id": 31,
+    "section": "🍌 Nano Banana Pro Examples",
+    "title": "Stylized Map",
+    "source_url": "https://x.com/Mr_AllenT/status/1992292210511929833?s=20",
+    "author": "Mr_AllenT",
+    "author_url": "https://x.com/Mr_AllenT",
+    "images": [
+      {
+        "src": "images/pro_case31/input.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/pro_case31/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Please show me a Las Vegas casino style aerial view."
+  },
+  {
+    "id": 1,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Illustration to Figure",
+    "source_url": "https://x.com/ZHO_ZHO_ZHO/status/1958539464994959715",
+    "author": "ZHO_ZHO_ZHO",
+    "author_url": "https://x.com/ZHO_ZHO_ZHO",
+    "images": [
+      {
+        "src": "images/case1/input0.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/case1/output0.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "turn this photo into a character figure. Behind it, place a box with the character's image printed on it, and a computer showing the Blender modeling process on its screen. In front of the box, add a round plastic base with the character figure standing on it. set the scene indoors if possible"
+  },
+  {
+    "id": 2,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Generate Ground View from Map Arrow",
+    "source_url": "https://x.com/tokumin/status/**1960583251460022626**",
+    "author": "tokumin",
+    "author_url": "https://x.com/tokumin",
+    "images": [
+      {
+        "src": "images/case2/input.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/case2/output.jpg",
+        "alt": "Output Result"
+      },
+      {
+        "src": "images/case2/input3.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/case2/output3.jpg",
+        "alt": "Output Result"
+      },
+      {
+        "src": "images/case2/input2.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/case2/output2.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "draw what the red arrow sees \n/ \ndraw the real world view from the red circle in the direction of the arrow."
+  },
+  {
+    "id": 3,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Real World AR Information",
+    "source_url": "https://x.com/bilawalsidhu/status/1960529167742853378",
+    "author": "bilawalsidhu",
+    "author_url": "https://x.com/bilawalsidhu",
+    "images": [
+      {
+        "src": "images/case3/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "you are a location-based AR experience generator. highlight [point of interest] in this image and annotate relevant information about it."
+  },
+  {
+    "id": 4,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Extract 3D Buildings/Make Isometric Models",
+    "source_url": "https://x.com/Zieeett/status/1960420874806247762",
+    "author": "Zieeett",
+    "author_url": "https://x.com/Zieeett",
+    "images": [
+      {
+        "src": "images/case4/input.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/case4/output.jpg",
+        "alt": "Output Result"
+      },
+      {
+        "src": "images/case4/input2.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/case4/output2.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Make Image Daytime and Isometric [Building Only]"
+  },
+  {
+    "id": 5,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Photos of Yourself in Different Eras",
+    "source_url": "https://x.com/AmirMushich/status/1960810850224091439",
+    "author": "AmirMushich",
+    "author_url": "https://x.com/AmirMushich",
+    "images": [
+      {
+        "src": "images/case5/input.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/case5/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Change the characer's style to [1970]'s classical [male] style\n\nAdd [long curly] hair, \n[long mustache], \nchange the background to the iconic [californian summer landscape]\n\nDon't change the character's face"
+  },
+  {
+    "id": 6,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Multi-Reference Image Generation",
+    "source_url": "https://x.com/MrDavids1/status/1960783672665128970",
+    "author": "MrDavids1",
+    "author_url": "https://x.com/MrDavids1",
+    "images": [
+      {
+        "src": "images/case6/input.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/case6/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "A model is posing and leaning against a pink bmw. She is wearing the following items, the scene is against a light grey background. The green alien is a keychain and it's attached to the pink handbag. The model also has a pink parrot on her shoulder. There is a pug sitting next to her wearing a pink collar and gold headphones."
+  },
+  {
+    "id": 7,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Automatic Photo Editing",
+    "source_url": "https://x.com/op7418/status/1960528616573558864",
+    "author": "op7418",
+    "author_url": "https://x.com/op7418",
+    "images": [
+      {
+        "src": "images/case7/input.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/case7/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "This photo is very boring and plain. Enhance it! Increase the contrast, boost the colors, and improve the lighting to make it richer,You can crop and delete details that affect the composition."
+  },
+  {
+    "id": 8,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Hand Drawing Controls Multi-Character Poses",
+    "source_url": "https://x.com/op7418/status/1960536717242573181",
+    "author": "op7418",
+    "author_url": "https://x.com/op7418",
+    "images": [
+      {
+        "src": "images/case8/input.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/case8/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Have these two characters fight using the pose from Figure 3. Add appropriate visual backgrounds and scene interactions,Generated image ratio is 16:9"
+  },
+  {
+    "id": 9,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Cross-View Image Generation",
+    "source_url": "https://x.com/op7418/status/1960896630586310656",
+    "author": "op7418",
+    "author_url": "https://x.com/op7418",
+    "images": [
+      {
+        "src": "images/case9/input.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/case9/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Convert the photo to a top-down view and mark the location of the photographer."
+  },
+  {
+    "id": 10,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Custom Character Stickers",
+    "source_url": "https://x.com/op7418/status/1960385812132192509",
+    "author": "op7418",
+    "author_url": "https://x.com/op7418",
+    "images": [
+      {
+        "src": "images/case10/input.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/case10/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Help me turn the character into a white outline sticker similar to Figure 2. The character needs to be transformed into a web illustration style, and add a playful white outline short phrase describing Figure 1."
+  },
+  {
+    "id": 11,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Anime to Real Coser",
+    "source_url": "https://x.com/ZHO_ZHO_ZHO/status/1960946893971706306",
+    "author": "ZHO_ZHO_ZHO",
+    "author_url": "https://x.com/ZHO_ZHO_ZHO",
+    "images": [
+      {
+        "src": "images/case11/input.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/case11/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Generate a photo of a girl cosplaying this illustration, with the background set at Comiket"
+  },
+  {
+    "id": 12,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Generate Character Design",
+    "source_url": "https://x.com/ZHO_ZHO_ZHO/status/1960669234276753542",
+    "author": "ZHO_ZHO_ZHO",
+    "author_url": "https://x.com/ZHO_ZHO_ZHO",
+    "images": [
+      {
+        "src": "images/case12/input.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/case12/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Generate character design for me (Character Design)\n\nProportion design (different height comparisons, head-to-body ratio, etc.)\n\nThree views (front, side, back)\n\nExpression design (Expression Sheet) → like the image you sent\n\nPose design (Pose Sheet) → various common poses\n\nCostume design (Costume Design)"
+  },
+  {
+    "id": 13,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Color Line Art with Color Palette",
+    "source_url": "https://x.com/ZHO_ZHO_ZHO/status/1960652077891510752",
+    "author": "ZHO_ZHO_ZHO",
+    "author_url": "https://x.com/ZHO_ZHO_ZHO",
+    "images": [
+      {
+        "src": "images/case13/input.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/case13/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Accurately use the color palette from Figure 2 to color the character in Figure 1"
+  },
+  {
+    "id": 14,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Article Infographic",
+    "source_url": "https://weibo.com/5648162302/5204549851155423?wm=3333_2001&from=10F8393010&sourcetype=weixin&s_trans=7836809604_5204549851155423&s_channel=4",
+    "author": "Huang Jian",
+    "author_url": "https://weibo.com/u/5648162302",
+    "images": [
+      {
+        "src": "images/case14/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Generate an infographic for the article content\nRequirements:\n1. Translate the content into English and extract key information from the article\n2. Keep the content in the image concise, only retaining the main title\n3. Use English text in the image\n4. Add rich and cute cartoon characters and elements"
+  },
+  {
+    "id": 15,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Change Multiple Hairstyles",
+    "source_url": "https://x.com/balconychy/status/1960665038504779923",
+    "author": "balconychy",
+    "author_url": "https://x.com/balconychy",
+    "images": [
+      {
+        "src": "images/case15/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Generate avatars of this person with different hairstyles in a 3x3 grid format"
+  },
+  {
+    "id": 16,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Model Annotation Explanation Diagram",
+    "source_url": "https://x.com/berryxia_ai/status/1960708465586004305",
+    "author": "berryxia_ai",
+    "author_url": "https://x.com/berryxia_ai",
+    "images": [
+      {
+        "src": "images/case16/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Draw [3D human organ model display example heart] for academic presentation, with annotations and explanations, suitable for showcasing its principles and [each organ's] functions, very realistic, highly detailed, with extremely fine design."
+  },
+  {
+    "id": 17,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Custom Marble Sculpture",
+    "source_url": "https://x.com/umesh_ai/status/1960370946562564353",
+    "author": "umesh_ai",
+    "author_url": "https://x.com/umesh_ai",
+    "images": [
+      {
+        "src": "images/case17/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "A photorealistic image of an ultra-detailed sculpture of the subject in image made of shining marble. The sculpture should display smooth and reflective marble surface, emphasizing its luster and artistic craftsmanship. The design is elegant, highlighting the beauty and depth of marble. The lighting in the image should enhance the sculpture's contours and textures, creating a visually stunning and mesmerizing effect"
+  },
+  {
+    "id": 18,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Cook Based on Ingredients",
+    "source_url": "https://x.com/Gdgtify/status/1960907695348691075",
+    "author": "Gdgtify",
+    "author_url": "https://x.com/Gdgtify",
+    "images": [
+      {
+        "src": "images/case18/input1.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/case18/output1.jpg",
+        "alt": "Output Result"
+      },
+      {
+        "src": "images/case18/input2.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/case18/output2.jpg",
+        "alt": "Output Result"
+      },
+      {
+        "src": "images/case18/input3.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/case18/output3.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "make me a delicious lunch with these ingredients, and put it on a plate , zoomed in view of the plate, remove the other plates and ingredients."
+  },
+  {
+    "id": 19,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Math Problem Reasoning",
+    "source_url": "https://www.xiaohongshu.com/explore/68ade0e7000000001d036677?note_flow_source=wechat&xsec_token=AB4tWI6xCrE2v5euckYXKCBlbQbA-YNoqI5iKKqqQwWpY=",
+    "author": "Gorden Sun",
+    "author_url": "https://www.xiaohongshu.com/user/profile/632e72f900000000230397fe?xsec_token=ABeSWJqqsTwTtj3KG1HSTt_vwRcODR4jDJnj2dp0k42YI%3D&xsec_source=pc_note",
+    "images": [
+      {
+        "src": "images/case19/input.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/case19/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Write the answer to the problem in the corresponding position based on the question"
+  },
+  {
+    "id": 20,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Old Photo Colorization",
+    "source_url": "https://x.com/GeminiApp/status/1960347483021959197",
+    "author": "GeminiApp",
+    "author_url": "https://x.com/GeminiApp",
+    "images": [
+      {
+        "src": "images/case20/input.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/case20/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "restore and colorize this photo."
+  },
+  {
+    "id": 21,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "OOTD Outfit",
+    "source_url": "https://medium.com/%40302.AI/google-nano-banana-vs-qwen-gpt-flux-topping-the-image-editing-leaderboard-96038b01bdcd",
+    "author": "302.AI",
+    "author_url": "https://medium.com/@302.AI",
+    "images": [
+      {
+        "src": "images/case21/input.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/case21/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Choose the person in Image 1 and dress them in all the clothing and accessories from Image 2. Shoot a series of realistic OOTD-style photos outdoors, using natural lighting, a stylish street style, and clear full-body shots. Keep the person's identity and pose from Image 1, but show the complete outfit and accessories from Image 2 in a cohesive, stylish way."
+  },
+  {
+    "id": 22,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Character Clothing Change",
+    "source_url": "https://x.com/skirano/status/1960343968320737397",
+    "author": "skirano",
+    "author_url": "https://x.com/skirano",
+    "images": [
+      {
+        "src": "images/case22/input.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/case22/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Replace the person's clothing in the input image with the target clothing shown in the reference image. Keep the person's pose, facial expression, background, and overall realism unchanged. Make the new outfit look natural, well-fitted, and consistent with lighting and shadows. Do not alter the person's identity or the environment — only change the clothes."
+  },
+  {
+    "id": 23,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Multi-View Result Generation",
+    "source_url": "https://x.com/Error_HTTP_404/status/1960405116701303294",
+    "author": "Error_HTTP_404",
+    "author_url": "https://x.com/Error_HTTP_404",
+    "images": [
+      {
+        "src": "images/case23/input.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/case23/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Generate the Front, Rear, Left, Right, Top, Bottom views on white. Evenly spaced. Consistent subject. Isometric Perspective Equivalence."
+  },
+  {
+    "id": 24,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Movie Storyboard",
+    "source_url": "",
+    "author": "GeminiApp",
+    "author_url": "@GeminiApp",
+    "images": [
+      {
+        "src": "images/case24/input.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/case24/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Create an addictively intriguing 12 part story with 12 images with these two characters in a classic black and white film noir detective story. Make it about missing treasure that they get clues for throughout and then finally discover. The story is thrilling throughout with emotional highs and lows and ending on a great twist and high note. Do not include any words or text on the images but tell the story purely through the imagery itself."
+  },
+  {
+    "id": 25,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Character Pose Modification",
+    "source_url": "https://x.com/arrakis_ai/status/1955901155726516652",
+    "author": "arrakis_ai",
+    "author_url": "https://x.com/arrakis_ai",
+    "images": [
+      {
+        "src": "images/case25/input.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/case25/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Have the person in the picture look straight ahead"
+  },
+  {
+    "id": 26,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Generate image from line drawing",
+    "source_url": "https://x.com/ZHO_ZHO_ZHO/status/1961024423596872184",
+    "author": "ZHO_ZHO_ZHO",
+    "author_url": "https://x.com/ZHO_ZHO_ZHO",
+    "images": [
+      {
+        "src": "images/case26/input.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/case26/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Change the pose of the person in Figure 1 to that of Figure 2, and shoot in a professional studio"
+  },
+  {
+    "id": 27,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Add Watermark to Image",
+    "source_url": "https://x.com/AiMachete/status/1963038793705128219",
+    "author": "AiMachete",
+    "author_url": "https://x.com/AiMachete",
+    "images": [
+      {
+        "src": "images/case27/input.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/case27/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Watermark the word ‘TRUMP’ over and over again across the whole image."
+  },
+  {
+    "id": 28,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Knowledge Reasoning Image Generation",
+    "source_url": "https://x.com/icreatelife/status/1962998951948517428",
+    "author": "icreatelife",
+    "author_url": "https://x.com/icreatelife",
+    "images": [
+      {
+        "src": "images/case28/output.jpg",
+        "alt": "Output Result"
+      },
+      {
+        "src": "images/case28/output1.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Make me an infographic of 5 tallest buildings in the world / Make a colorful infographic of the sweetest things on Earth"
+  },
+  {
+    "id": 29,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Red Pen Annotations",
+    "source_url": "https://x.com/AiMachete/status/1962356993550643355",
+    "author": "AiMachete",
+    "author_url": "https://x.com/AiMachete",
+    "images": [
+      {
+        "src": "images/case29/input.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/case29/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Analyze this image. Use red pen to denote where you can improve."
+  },
+  {
+    "id": 30,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Explosive Food",
+    "source_url": "https://x.com/icreatelife/status/1962724040205803773",
+    "author": "icreatelife",
+    "author_url": "https://x.com/icreatelife",
+    "images": [
+      {
+        "src": "images/case30/output.jpg",
+        "alt": "Output Result"
+      },
+      {
+        "src": "images/case30/output1.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Photograph this product in a dramatic modern scene accompanied by explosive outward dynamic arrangement of the key ingredients fresh and raw flying around the product signifying its freshness and nutritional value. promo ad shot, without text, product is emphasized, with the key brand colors as background."
+  },
+  {
+    "id": 31,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Create Comic Book",
+    "source_url": "https://x.com/icreatelife/status/1961977580849873169",
+    "author": "icreatelife",
+    "author_url": "https://x.com/icreatelife",
+    "images": [
+      {
+        "src": "images/case31/input.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/case31/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Based on the uploaded image, make a comic book strip, add text, write a compelling story. I want a superhero comic book."
+  },
+  {
+    "id": 32,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Action Figure",
+    "source_url": "https://x.com/icreatelife/status/1961653618529935720",
+    "author": "icreatelife",
+    "author_url": "https://x.com/icreatelife",
+    "images": [
+      {
+        "src": "images/case32/input.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/case32/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "make an action figure of me that says [“AI Evangelist - Kris”] and features [coffee, turtle, laptop, phone and headphones]"
+  },
+  {
+    "id": 33,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Map to Isometric Buildings",
+    "source_url": "https://x.com/demishassabis/status/1961077016830083103",
+    "author": "demishassabis",
+    "author_url": "https://x.com/demishassabis",
+    "images": [
+      {
+        "src": "images/case33/input.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/case33/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Take this location and make the landmark an isometric image (building only), in the stvle of the game Theme Park"
+  },
+  {
+    "id": 34,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Reference Image Controls Character Expression",
+    "source_url": "https://x.com/ZHO_ZHO_ZHO/status/1963156830458085674",
+    "author": "ZHO_ZHO_ZHO",
+    "author_url": "https://x.com/ZHO_ZHO_ZHO",
+    "images": [
+      {
+        "src": "images/case34/case.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Character reference from Image 1 / Change to the expression from Image 2"
+  },
+  {
+    "id": 35,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Illustration Drawing Process Four-Panel",
+    "source_url": "https://x.com/ZHO_ZHO_ZHO/status/1961772524611768452",
+    "author": "ZHO_ZHO_ZHO",
+    "author_url": "https://x.com/ZHO_ZHO_ZHO",
+    "images": [
+      {
+        "src": "images/case35/case.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Generate a four-panel drawing process for the character: Step 1: Line art, Step 2: Flat colors, Step 3: Add shadows, Step 4: Refine and complete. No text."
+  },
+  {
+    "id": 36,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Virtual Makeup Try-On",
+    "source_url": "https://x.com/ZHO_ZHO_ZHO/status/1962778069242126824",
+    "author": "ZHO_ZHO_ZHO",
+    "author_url": "https://x.com/ZHO_ZHO_ZHO",
+    "images": [
+      {
+        "src": "images/case36/case.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Apply the makeup from Image 2 to the character in Image 1, while maintaining the pose from Image 1."
+  },
+  {
+    "id": 37,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Makeup Analysis",
+    "source_url": "https://x.com/ZHO_ZHO_ZHO/status/1962784384693739621",
+    "author": "ZHO_ZHO_ZHO",
+    "author_url": "https://x.com/ZHO_ZHO_ZHO",
+    "images": [
+      {
+        "src": "images/case37/input.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/case37/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Analyze this image. Use a red pen to mark areas that can be improved\nAnalyze this image. Use a red pen to denote where you can improve"
+  },
+  {
+    "id": 38,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Google Maps View of Middle-earth",
+    "source_url": "https://x.com/techhalla/status/1962292272227102941",
+    "author": "TechHallo",
+    "author_url": "https://x.com/techhalla",
+    "images": [
+      {
+        "src": "images/case38/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Dashcam Google Street View shot | [Hobbiton Street] | [hobbits carrying out daily tasks like gardening and smoking pipes] | [Sunny weather]"
+  },
+  {
+    "id": 39,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Typographic Illustration Generation",
+    "source_url": "https://x.com/umesh_ai/status/1961110485543371145",
+    "author": "Umesh",
+    "author_url": "https://x.com/umesh_ai",
+    "images": [
+      {
+        "src": "images/case39/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Create a minimalist black-and-white typographic illustration of the scene riding a bicycle using only the letters in the phrase ['riding a bicycle'] . Each letter should be creatively shaped or positioned to form the rider, the bicycle, and a sense of motion. The design should be clean, ultra-minimalist, and entirely composed of the modified ['riding a bicycle'] letters without adding any extra shapes or lines. The letters should flow or curve to mimic the natural form of the scene, while still remaining legible."
+  },
+  {
+    "id": 40,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Multiple Character Poses Generation",
+    "source_url": "https://x.com/tapehead_Lab/status/1960878455299694639",
+    "author": "tapehead_Lab",
+    "author_url": "https://x.com/tapehead_Lab",
+    "images": [
+      {
+        "src": "images/case40/case.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Please create a pose sheet for this illustration, making various poses!"
+  },
+  {
+    "id": 41,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Product Packaging Generation",
+    "source_url": "https://x.com/ZHO_ZHO_ZHO/status/1962763864875167971",
+    "author": "ZHO_ZHO_ZHO",
+    "author_url": "https://x.com/ZHO_ZHO_ZHO",
+    "images": [
+      {
+        "src": "images/case41/case.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Apply the design from Image 1 to the can in Image 2, and place it in a minimalist design setting, professional photography"
+  },
+  {
+    "id": 42,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Overlay Filter/Material",
+    "source_url": "https://x.com/ZHO_ZHO_ZHO/status/1962520937011855793",
+    "author": "ZHO_ZHO_ZHO",
+    "author_url": "https://x.com/ZHO_ZHO_ZHO",
+    "images": [
+      {
+        "src": "images/case42/case.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Overlay the [glass] effect from Image 2 onto the photo in Image 1"
+  },
+  {
+    "id": 43,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Control Character Face Shape",
+    "source_url": "https://x.com/ZHO_ZHO_ZHO/status/1961802767493939632",
+    "author": "ZHO_ZHO_ZHO",
+    "author_url": "https://x.com/ZHO_ZHO_ZHO",
+    "images": [
+      {
+        "src": "images/case43/case.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Design the character from Image 1 as a chibi version according to the face shape from Image 2"
+  },
+  {
+    "id": 44,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Lighting Control",
+    "source_url": "https://x.com/ZHO_ZHO_ZHO/status/1961779457372602725",
+    "author": "ZHO_ZHO_ZHO",
+    "author_url": "https://x.com/ZHO_ZHO_ZHO",
+    "images": [
+      {
+        "src": "images/case44/case.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Change the character from Image 1 to the lighting from Image 2, with dark areas as shadows"
+  },
+  {
+    "id": 45,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "LEGO Minifigure",
+    "source_url": "https://x.com/ZHO_ZHO_ZHO/status/1961395526198595771",
+    "author": "ZHO_ZHO_ZHO",
+    "author_url": "https://x.com/ZHO_ZHO_ZHO",
+    "images": [
+      {
+        "src": "images/case45/input.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/case45/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Transform the person in the photo into a LEGO minifigure packaging box style, presented in isometric perspective. Label the box with the title \"ZHOGUE\". Inside the box, display the LEGO minifigure based on the person in the photo, along with their essential items (such as makeup, bags, or other items) as LEGO accessories. Beside the box, also display the actual LEGO minifigure itself, unpackaged, rendered in a realistic and vivid style."
+  },
+  {
+    "id": 46,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Gundam Model Figure",
+    "source_url": "https://x.com/ZHO_ZHO_ZHO/status/1961412823340265509",
+    "author": "ZHO_ZHO_ZHO",
+    "author_url": "https://x.com/ZHO_ZHO_ZHO",
+    "images": [
+      {
+        "src": "images/case46/input.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/case46/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Transform the person in the photo into a Gundam model kit packaging box style, presented in isometric perspective. Label the box with the title \"ZHOGUE\". Inside the box, display a Gundam-style mechanical version of the person from the photo, along with their essentials (such as makeup, bags, or other items) redesigned as futuristic mechanical accessories. The packaging should resemble real Gunpla boxes, including technical illustrations, instruction manual-style details, and sci-fi fonts. Beside the box, also display the actual Gundam-style mechanical figure itself, outside the packaging, rendered in a realistic and lifelike style, similar to official Bandai promotional renders."
+  },
+  {
+    "id": 47,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Hardware Exploded View",
+    "source_url": "https://x.com/AIimagined/status/1961431851245211958",
+    "author": "AIimagined",
+    "author_url": "https://x.com/AIimagined",
+    "images": [
+      {
+        "src": "images/case47/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Exploded view of a DSLR showing all its accessories and internal components such as lens, filter,  internal components, lens, sensor, screws, buttons, viewfinder, housing, and circuit board. Maintain red accents of the DSLR"
+  },
+  {
+    "id": 48,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Food Calorie Annotation",
+    "source_url": "https://x.com/icreatelife/status/1963646757222715516",
+    "author": "icreatelife",
+    "author_url": "https://x.com/icreatelife",
+    "images": [
+      {
+        "src": "images/case48/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "annotate this meal with names of food and calorie density and approximate calories"
+  },
+  {
+    "id": 49,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Extract Subject and Place on Transparent Layer",
+    "source_url": "https://x.com/nglprz/status/1961494974555394068",
+    "author": "nglprz",
+    "author_url": "https://x.com/icreatelife",
+    "images": [
+      {
+        "src": "images/case49/input.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/case49/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "extract the [samurai] and put transparent background"
+  },
+  {
+    "id": 50,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Image Outpainting Repair",
+    "source_url": "https://x.com/bwabbage/status/1962903212937130450",
+    "author": "bwabbage",
+    "author_url": "https://x.com/bwabbage",
+    "images": [
+      {
+        "src": "images/case50/input.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/case50/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Repair the checkerboard (transparent) parts of the image and restore a complete, coherent photo."
+  },
+  {
+    "id": 51,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Ancient Map → Historical Scene Photo",
+    "source_url": "https://x.com/levelsio/status/1961595333034598487",
+    "author": "levelsio",
+    "author_url": "https://x.com/levelsio",
+    "images": [
+      {
+        "src": "images/case51/input.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/case51/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "full colour photograph. New Amsterdam in 1660. make sure it's full modern colors as if it's a photograph taken today."
+  },
+  {
+    "id": 52,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Fashion Moodboard Collage",
+    "source_url": "https://x.com/tetumemo/status/1962480699904282861",
+    "author": "tetumemo",
+    "author_url": "https://x.com/tetumemo",
+    "images": [
+      {
+        "src": "images/case52/input.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/case52/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "A fashion mood board collage. Surround a portrait with cutouts of the individual items the model is wearing. Add handwritten notes and sketches in a playful, marker-style font, and include the brand name and source of each item in English. The overall aesthetic should be creative and cute."
+  },
+  {
+    "id": 53,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Delicate Cute Product Photo",
+    "source_url": "https://x.com/azed_ai/status/1962878353784066342",
+    "author": "azed_ai",
+    "author_url": "https://x.com/azed_ai",
+    "images": [
+      {
+        "src": "images/case53/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "A high-resolution advertising photograph of a realistic, miniature [PRODUCT] held delicately between a person's thumb and index finger.  clean and white background, studio lighting, soft shadows. The hand is well-groomed, natural skin tone, and positioned to highlight the product’s shape and details. The product appears extremely small but hyper-detailed and brand-accurate, centered in the frame with a shallow depth of field. Emulates luxury product photography and minimalist commercial style."
+  },
+  {
+    "id": 54,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Place Anime Statue in Real Life",
+    "source_url": "https://x.com/riddi0908/status/1963758463135412699",
+    "author": "riddi0908",
+    "author_url": "https://x.com/riddi0908",
+    "images": [
+      {
+        "src": "images/case54/input.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/case54/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "A realistic photographic work. A gigantic statue of this person has been placed in a square in the center of Tokyo, with people looking up at it."
+  },
+  {
+    "id": 55,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Create an Itasha Car",
+    "source_url": "https://x.com/riddi0908/status/1963422536819249239",
+    "author": "riddi0908",
+    "author_url": "https://x.com/riddi0908",
+    "images": [
+      {
+        "src": "images/case55/input.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/case55/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Create a professional photograph of a sporty car with anime-style character artwork as itasha (painted car) design, shot at a famous tourist destination or scenic landmark. The car features large, prominently displayed anime character illustrations with simple, clean design composition. The character artwork should be painted in vibrant anime art style with bold colors and clear details. Position the vehicle at a recognizable tourist spot or scenic location with good natural lighting that showcases both the car's sporty appearance and the character artwork. Use professional automotive photography techniques with proper depth of field to highlight the itasha design while incorporating the scenic background for tourism appeal, suitable for promotional or enthusiast marketing materials."
+  },
+  {
+    "id": 56,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Manga Composition",
+    "source_url": "https://x.com/namaedousiyoka/status/1962461786181161340",
+    "author": "namaedousiyoka",
+    "author_url": "https://x.com/namaedousiyoka",
+    "images": [
+      {
+        "src": "images/case56/input.jpg",
+        "alt": "Character Reference"
+      },
+      {
+        "src": "images/case56/input2.jpg",
+        "alt": "Scene Composition Reference"
+      },
+      {
+        "src": "images/case56/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": ""
+  },
+  {
+    "id": 57,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Manga Style Conversion",
+    "source_url": "https://x.com/nobisiro_2023/status/1961231347986698371",
+    "author": "nobisiro_2023",
+    "author_url": "https://x.com/nobisiro_2023",
+    "images": [
+      {
+        "src": "images/case57/input.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/case57/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Convert the input photo into a black-and-white manga-style line drawing."
+  },
+  {
+    "id": 58,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Isometric Holographic Wireframe",
+    "source_url": "https://x.com/tetumemo/status/1964574226155000312",
+    "author": "tetumemo",
+    "author_url": "https://x.com/tetumemo",
+    "images": [
+      {
+        "src": "images/case58/input.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/case58/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Based on the uploaded image, convert it into a holographic depiction using wireframe lines only."
+  },
+  {
+    "id": 59,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Minecraft-Style Scene Generation",
+    "source_url": "https://x.com/tetumemo/status/1964860047705743700",
+    "author": "tetumemo",
+    "author_url": "https://x.com/tetumemo",
+    "images": [
+      {
+        "src": "images/case59/input.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/case59/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Using this location, create an isometric HD-2D Minecraft-style image of the landmark (buildings only)."
+  },
+  {
+    "id": 60,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Apply Material Sphere to Logo",
+    "source_url": "https://x.com/ZHO_ZHO_ZHO/status/1964995347505352794",
+    "author": "ZHO_ZHO_ZHO",
+    "author_url": "https://x.com/ZHO_ZHO_ZHO",
+    "images": [
+      {
+        "src": "images/case60/case.jpg",
+        "alt": "Example"
+      }
+    ],
+    "prompt": "Apply the material from Image 2 to the logo in Image 1, present it as a 3D object, render in a C4D-like style, with a solid-color background."
+  },
+  {
+    "id": 61,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Floor Plan 3D Render",
+    "source_url": "https://x.com/op7418/status/1961329148271513695",
+    "author": "op7418",
+    "author_url": "https://x.com/op7418",
+    "images": [
+      {
+        "src": "images/case61/input.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/case61/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Convert this residential floor plan into an isometric, photo-realistic 3D rendering of the house."
+  },
+  {
+    "id": 62,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Reset Camera Parameters",
+    "source_url": "https://x.com/hckinz/status/1962803203063586895",
+    "author": "hckinz",
+    "author_url": "https://x.com/hckinz",
+    "images": [
+      {
+        "src": "images/case62/input.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/case62/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "RAW-ISO [100] - [F2.8-1/200 24mm] settings"
+  },
+  {
+    "id": 63,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Create an ID Photo",
+    "source_url": "https://x.com/songguoxiansen/status/1963602241610551609",
+    "author": "songguoxiansen",
+    "author_url": "https://x.com/songguoxiansen",
+    "images": [
+      {
+        "src": "images/case63/input.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/case63/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Crop the head and create a 2-inch ID photo with:\n  1. Blue background\n  2. Professional business attire\n  3. Frontal face\n  4. Slight smile"
+  },
+  {
+    "id": 64,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Scene A6 Folding Card",
+    "source_url": "https://x.com/Gdgtify/status/19649795223709287319",
+    "author": "Gdgtify",
+    "author_url": "https://x.com/Gdgtify",
+    "images": [
+      {
+        "src": "images/case64/input.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/case64/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Draw an A6 folding card: when opened, it reveals a complete 3D spherical tiny house with a miniature paper garden and a bonsai tree inside."
+  },
+  {
+    "id": 65,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Design a Chess Set",
+    "source_url": "https://x.com/Gdgtify/status/1964679042994442454",
+    "author": "Gdgtify",
+    "author_url": "https://x.com/Gdgtify",
+    "images": [
+      {
+        "src": "images/case65/case.jpg",
+        "alt": "Example"
+      }
+    ],
+    "prompt": "Draw a chessboard and a set of 3D-printable chess pieces inspired by this image."
+  },
+  {
+    "id": 66,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Split-Contrast Style Photo",
+    "source_url": "https://x.com/fofrAI/status/1964818395381248397",
+    "author": "fofrAI",
+    "author_url": "https://x.com/fofrAI",
+    "images": [
+      {
+        "src": "images/case66/case.jpg",
+        "alt": "Example"
+      }
+    ],
+    "prompt": "A photo of a bedroom split down the middle: the left side is 2018 and the right side is 1964, in the same room."
+  },
+  {
+    "id": 67,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Jewelry Collection Design",
+    "source_url": "https://x.com/Gdgtify/status/1964419331342909777",
+    "author": "Gdgtify",
+    "author_url": "https://x.com/Gdgtify",
+    "images": [
+      {
+        "src": "images/case67/input.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/case67/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Transform this image into a 5-piece jewelry collection."
+  },
+  {
+    "id": 68,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Merchandise Design",
+    "source_url": "https://x.com/0xFramer/status/1964992117324886349",
+    "author": "0xFramer",
+    "author_url": "https://x.com/0xFramer",
+    "images": [
+      {
+        "src": "images/case68/input.jpg",
+        "alt": "Input Image"
+      },
+      {
+        "src": "images/case68/output.jpg",
+        "alt": "Output Result"
+      }
+    ],
+    "prompt": "Create merchandise using this character image."
+  },
+  {
+    "id": 69,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Model Holographic Projection",
+    "source_url": "https://x.com/UNIBRACITY/status/1966122746288681461",
+    "author": "UNIBRACITY",
+    "author_url": "https://x.com/UNIBRACITY",
+    "images": [
+      {
+        "src": "images/case69/output.png",
+        "alt": "Output result"
+      }
+    ],
+    "prompt": "Ultra-realistic product photo.  \nSubject: virtual holographic character [CHARACTER], floating above a circular hologram projector Ø120 mm placed on a modern desk.  \n\nProjection source rules:  \n- If input reference is a 3D object → show a desktop 3D scanner beside the projector.  \n  Place the reference object on the scanner plate.  \n  The hologram above the projector is generated from this scanned object.  \n- If input reference is a 2D image → show a modern PC with monitor on the desk.  \n  Display the reference image on the monitor screen.  \n  The hologram above the projector is generated from this screen content.  \n\nHologram rendering rules:  \n- Character always appears as a semi-transparent volumetric image, background faintly visible through.  \n- No beams, no particles, no solid statue surfaces.  \n- Balanced anatomy (1/7–1/8 head-to-body ratio), correct proportions.  \n- Natural pose with clear silhouette.  \n- Hair, outfit folds, and accessories visible but translucent.  \n- Face crisp and expressive, readable at 1000 px crop.  \n- No copyrighted characters, no branded designs, no IP logos.  \n\nEnvironment: modern desk with projector base + conditional device (scanner or monitor).  \nCamera: 85–100 mm lens, 3/4 hero angle, eye-level, f/11–f/16, ISO100, tripod.  \nLighting: desk softly illuminated; holographic figure defined only by volumetric light.  \nBackground: seamless black studio with subtle reflections.  \n\nOutput: 4:5, 2048×2560.  \n\nNegative: text-free, watermark-free, logo-free, brand-free, copyrighted characters, franchise IP, trademarked designs, resin, PVC, physical statue, opaque surfaces, toy gloss, beams, scanlines, dots, distortion, extra digits.  \nSampling: deterministic, seed=12345, temperature=0."
+  },
+  {
+    "id": 70,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Giant Figure Scaffolding",
+    "source_url": "https://x.com/songguoxiansen/status/1965960484684968234",
+    "author": "songguoxiansen",
+    "author_url": "https://x.com/songguoxiansen",
+    "images": [
+      {
+        "src": "images/case70/input.png",
+        "alt": "Input image"
+      },
+      {
+        "src": "images/case70/output.png",
+        "alt": "Output result"
+      }
+    ],
+    "prompt": "A hyper-realistic 3D render of the person in the image standing and taking a selfie. \nThe giant figure is surrounded by massive scaffolding, with many tiny construction workers working on it. \nThe scene is set in a city square, surrounded by modern buildings, moving vehicles (cars, buses), pedestrians, \nand a bright clear blue sky. The overall details are rich, presenting a photo-realistic texture with cinematic lighting effects."
+  },
+  {
+    "id": 71,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Building Extraction from Remote Sensing Image",
+    "source_url": "https://x.com/lehua555/status/1966124995949863310",
+    "author": "lehua555",
+    "author_url": "https://x.com/lehua555",
+    "images": [
+      {
+        "src": "images/case71/input.png",
+        "alt": "Input image"
+      },
+      {
+        "src": "images/case71/output.png",
+        "alt": "Output result"
+      }
+    ],
+    "prompt": "Remove everything in the image except the buildings."
+  },
+  {
+    "id": 72,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Component Extraction",
+    "source_url": "https://x.com/tetumemo/status/1965721026849018141",
+    "author": "tetumemo",
+    "author_url": "https://x.com/tetumemo",
+    "images": [
+      {
+        "src": "images/case72/input.png",
+        "alt": "Input image"
+      },
+      {
+        "src": "images/case72/output.png",
+        "alt": "Output result"
+      },
+      {
+        "src": "images/case73/input.jpg",
+        "alt": "Input image"
+      },
+      {
+        "src": "images/case73/output.jpg",
+        "alt": "Output result"
+      }
+    ],
+    "prompt": "Cut out each component and create a model sheet that retains the hologram."
+  },
+  {
+    "id": 74,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "High-Resolution Image Restoration",
+    "source_url": "https://x.com/op7418/status/1960540798573011209",
+    "author": "op7418",
+    "author_url": "https://x.com/op7418",
+    "images": [
+      {
+        "src": "images/case74/input.png",
+        "alt": "Input image"
+      },
+      {
+        "src": "images/case74/output.png",
+        "alt": "Output result"
+      }
+    ],
+    "prompt": "Enhance the resolution of this old image and add the appropriate texture details, reinterpreting it with modern anime techniques."
+  },
+  {
+    "id": 75,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Generate Miniature Scene from Image",
+    "source_url": "https://x.com/techhalla/status/1962088250199163285",
+    "author": "techhalla",
+    "author_url": "https://x.com/techhalla",
+    "images": [
+      {
+        "src": "images/case75/input.png",
+        "alt": "Input image"
+      },
+      {
+        "src": "images/case75/output.png",
+        "alt": "Output result"
+      }
+    ],
+    "prompt": "Convert the image to isometric view"
+  },
+  {
+    "id": 76,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Educational Comic",
+    "source_url": "https://x.com/op7418/status/1961811274683310110",
+    "author": "op7418",
+    "author_url": "https://x.com/op7418",
+    "images": [
+      {
+        "src": "images/case76/output.png",
+        "alt": "Output result"
+      }
+    ],
+    "prompt": "Help me generate multiple 16:9 doodle-style images to explain the concept of \"futures\" to middle school students. The images should have a consistent colorful, thick-pencil hand-drawn style, be rich in information, feature English text, use solid color backgrounds, have outlines around the cards, and include uniform titles, similar to a PowerPoint presentation."
+  },
+  {
+    "id": 77,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Custom Character Emoji Pack Generation",
+    "source_url": "https://x.com/vista8/status/1966164427243458977",
+    "author": "vista8",
+    "author_url": "https://x.com/vista8",
+    "images": [
+      {
+        "src": "images/case77/input.png",
+        "alt": "Input image"
+      },
+      {
+        "src": "images/case77/output.png",
+        "alt": "Output result"
+      }
+    ],
+    "prompt": "Using the character from Image 2, generate [x] emoji stickers based on various poses from Image 1."
+  },
+  {
+    "id": 78,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Restore Partially Eaten Food",
+    "source_url": "https://x.com/googlejapan/status/1965762180688584916",
+    "author": "googlejapan",
+    "author_url": "https://x.com/googlejapan",
+    "images": [
+      {
+        "src": "images/case78/input.png",
+        "alt": "Input image"
+      },
+      {
+        "src": "images/case78/output.png",
+        "alt": "Output result"
+      }
+    ],
+    "prompt": "Restore this half-eaten [XX] back to its original uneaten state."
+  },
+  {
+    "id": 79,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Fighting Game Interface Creation",
+    "source_url": "https://x.com/NanoBanana_labs/status/1965827209534517654",
+    "author": "NanoBanana_labs",
+    "author_url": "https://x.com/NanoBanana_labs",
+    "images": [
+      {
+        "src": "images/case79/input.png",
+        "alt": "Input image"
+      },
+      {
+        "src": "images/case79/output.png",
+        "alt": "Output result"
+      }
+    ],
+    "prompt": "Create a mid motion actionscene where both subject are in focuswith aThree-Quarter Angle in martial artsfighting stances. They are in the samecinematic scene. Remove the line downthe centre with a blurred crumbling ruins ina purple alien world in the background. Thescene is shot at sunrise. Modern Fightinggame health bars MORDON V'S DEATHSEED. power move. Hud style screeneffects.Add a thumbnail of each characterto the health bars. ense flares!"
+  },
+  {
+    "id": 80,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Model Cross-Section",
+    "source_url": "https://x.com/old_pgmrs_will/status/1966053092371444029",
+    "author": "old_pgmrs_will",
+    "author_url": "https://x.com/old_pgmrs_will",
+    "images": [
+      {
+        "src": "images/case80/input.png",
+        "alt": "Input image"
+      },
+      {
+        "src": "images/case80/output.png",
+        "alt": "Output result"
+      }
+    ],
+    "prompt": "Create a cutaway visualization of this car, show exterior intact on one side, and interior engine + seats exposed on the other side. Keep proportions accurate and details realistic."
+  },
+  {
+    "id": 81,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Pirate Wanted Poster",
+    "source_url": "https://x.com/old_pgmrs_will/status/1966053092371444029",
+    "author": "AI_Kei75",
+    "author_url": "https://x.com/AI_Kei75",
+    "images": [
+      {
+        "src": "images/case81/input.png",
+        "alt": "Input image"
+      },
+      {
+        "src": "images/case81/output.png",
+        "alt": "Output result"
+      }
+    ],
+    "prompt": "Using the original image, recreate a pirate's wanted poster drawn on parchment.\nBrown monochrome, with the texture of aged parchment.\nRetain the style and character design of the original image down to the smallest detail, and paste it large at the top of the wanted poster.\nA close-up of the face. Have the character wear a pirate hat.\nWrite the bounty amount at the bottom of the poster. The bounty amount will be random, and a fictitious currency unit will be used.\nBelow the bounty amount, write the crime in small letters. Use a fictitious language. English or Chinese characters may not be used."
+  },
+  {
+    "id": 82,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Merchandise Display Shelf",
+    "source_url": "https://x.com/tokyo_Valentine/status/1966888938838298727",
+    "author": "tokyo_Valentine",
+    "author_url": "https://x.com/tokyo_Valentine",
+    "images": [
+      {
+        "src": "images/case82/input.png",
+        "alt": "Input image"
+      },
+      {
+        "src": "images/case82/output.png",
+        "alt": "Output result"
+      }
+    ],
+    "prompt": "Remove the background from this illustration and turn it into merchandise like figurines.\nImage: Photorealistic\nLocation:\nThe shelves of a fictional convenience store that doesn't exist in Japan. The cute, pop atmosphere is complemented by neatly arranged merchandise featuring the illustration. The store's interior is dreamily bright and special, creating a special space that excites fans.\n\nCharacters:\nThese merchandise are displayed on the shelves.\n\nMerchandise Lineup:\nTwo large, approximately 50cm-long figures in the center of the screen (for a striking display)\nAcrylic stands (deformed versions of the original artwork)\n\nChibi figures (deformed versions of the original artwork)\n\nDakimakura pillows (large prints for a striking presence)\n\nJigsaw puzzles (visual art of the characters)\n\nStationery (notebooks, pens, clear files, etc., deformed versions of the original artwork)\n\nCardboards (deformed versions of the original artwork)\n\nPlush toys (deformed versions of the original artwork)\n\nDisplay:\nThe merchandise are neatly arranged on the shelves, maintaining the atmosphere of a convenience store while still filling the space with love for the characters. They're arranged in a way that teenage female fans can't help but want to pick them up.\n\nOverall tone:\nA dreamlike merchandise sales space. Cuteness and pop are at the forefront, and despite being a convenience store, it's presented as a \"holy land for fan activities.\"\nResolution: 4K, 4000px: 3000px"
+  },
+  {
+    "id": 83,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Comic Convention Booth",
+    "source_url": "https://x.com/tokyo_Valentine/status/1967174466636792287",
+    "author": "tokyo_Valentine",
+    "author_url": "https://x.com/tokyo_Valentine",
+    "images": [
+      {
+        "src": "images/case83/input.png",
+        "alt": "Input image"
+      },
+      {
+        "src": "images/case83/output.png",
+        "alt": "Output result"
+      }
+    ],
+    "prompt": "Erase the background and replace the characters with the following:\n\nCosplayers and Character Goods\n\nCharacter/Motif:\nCharacter goods based on the illustration\n\nHairstyle, Eyes, and Appearance:\n(Focus on merchandise, not the character itself.)\n\nMain Character: A cosplayer is holding a figurine in the center of the screen.\n\nLocation:\nComic Market (a doujinshi sales event).\nA spacious booth is filled with merchandise lined up on tables and shelves. The atmosphere is filled with excitement and anticipation.\n\nMerchandise Lineup:\n• A large, approximately 100cm figure is displayed in the center of the booth, creating an eye-catching display.\n• The character is displayed on an 80-inch LCD panel.\n• Acrylic Stands\n• Chibi Figures (Deformed)\n• Body Pillows (Large, Full-Length Character Print)\n• Jigsaw Puzzles (Using Character Artwork)\n• Stationery (Notebooks, Pens, Clear Files, etc.)\n• Desk Pads\n• Plush Toys (Deformed)\nExhibition/Display:\n• Goods neatly arranged throughout the booth, creating a unified look.\n• Utilizing desks and shelves reminiscent of doujinshi sales events, the layout encourages fans to pick up items.\n• With the energy of the visitors as a backdrop, the venue is presented as a special \"fan sanctuary.\"\nOverall Tone:\nA dreamlike sales space.\nWhile emphasizing cuteness and pop, the space evokes the unique enthusiasm of doujin events and the feeling of a \"sanctuary for fan activities.\"\nSwarms of people.\n\nImage Quality:\nPhotorealistic, 4K (4000px x 3000px)"
+  },
+  {
+    "id": 84,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Line Art to Doodle Drawing",
+    "source_url": "https://x.com/hAru_mAki_ch/status/1966877088365113722",
+    "author": "hAru_mAki_ch",
+    "author_url": "https://x.com/hAru_mAki_ch",
+    "images": [
+      {
+        "src": "images/case84/input.png",
+        "alt": "Input image"
+      },
+      {
+        "src": "images/case84/output.png",
+        "alt": "Output result"
+      }
+    ],
+    "prompt": "Make the uploaded picture book look as if it was drawn by a five-year-old child."
+  },
+  {
+    "id": 85,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Contemporary Art Exhibition Space",
+    "source_url": "https://x.com/UNIBRACITY/status/1967129632093991164",
+    "author": "UNIBRACITY",
+    "author_url": "https://x.com/UNIBRACITY",
+    "images": [
+      {
+        "src": "images/case85/output.png",
+        "alt": "Output result"
+      }
+    ],
+    "prompt": "An avant-garde contemporary art exhibition space themed around the reference image.\nThe entire exhibition hall (20.0 m x 20.0 m x 8.0 m) integrates architecture, lighting, flooring, walls, \nand ceiling into the artistic expression.\n\nAt the far end of the hall stands a massive wall 20 meters wide and 8 meters high. \nIn the center of this wall, the theme from the reference image is presented in a monumental artistic form. \nThe image is vivid and three-dimensional, rising toward the viewer, becoming the focal point of the entire space.\n\nA system-generated exhibition title plaque is installed below the central wall. \nThe title must be abstract, symbolic, and poetic, and must reflect a contemporary artwork. \nNo price display is provided.\n\nThe floor is polished granite with a reflectance of 0.35–0.40. \nPatterns and light derived from the reference image cascade across the surface of the work, \nresonating with the entire space as if responding to the footsteps of visitors. \nTactile paving bricks are in a similar color, seamlessly integrated, but only 5 mm high, providing a clear texture. \nThe work extends in a straight line from the entrance to the wall, creating a pause point before the artwork. \nAfter viewing, visitors are naturally guided to an opening on the right side (3 m wide x 3 m high). \nIn emergencies, floor-level emergency lighting ensures illumination of 1 lux.\n\nThe left and right walls and the ceiling each reinterpret an abstract element from the reference image, \ntransforming the entire space into a single artwork. \nThe flow of color, form, and light unifies the experience into an artistic whole.\n\nVisitor capacity is limited to 8–25 people. \nAll visitors face the large wall, moving in a straight line and pausing at the designated point. \nNo one looks back toward the entrance. \nOnly one staff member is stationed near the right-side entrance beside the wall. \nAll faces are blurred to ensure anonymity.\n\nThe composition is stable, with the central vanishing point always aligned with the center of the wall. \nVerticality is within ±0.5°. \nFloor reflections are precise, human figures appear natural. \nHands always show five fingers, eyes are symmetrical within a 3% margin. \nFabrics remain flat with no deformation.\n\nForbidden content: Elements unrelated to the reference image, missing or broken tactile paving, \nvisitors facing the entrance, logos or watermarks, overcrowding, toy-like gloss, 2D flat projections, \nneon glow, teal-orange tones, oversaturation, perspective collapse, mismatched reflections, \nanatomical anomalies, extra limbs, distorted faces, excessive outlines, banding, or vignetting.\n\nDoD: The entire venue will be a contemporary artwork centered on the theme of the reference image, \nwith the innermost structure forming a unified experience. \nThe tactile paving synchronizes perfectly with the flow of light, creating a clear pause point. \nVisitors are immersed in the space itself, and even in reproduction, SSIM will remain stable at 0.95 or above."
+  },
+  {
+    "id": 86,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Dark Gothic Tarot Card",
+    "source_url": "https://x.com/ImperfectEngel/status/1961833518163481001",
+    "author": "ImperfectEngel",
+    "author_url": "https://x.com/ImperfectEngel",
+    "images": [
+      {
+        "src": "images/case86/output.png",
+        "alt": "Output result"
+      }
+    ],
+    "prompt": "Generate a dark gothic tarot card featuring me from this image. Include [“AI Artist - Shira”] and [coffee, white fluffy chubby cat with pink bow, laptop, phone, headphones] as symbols, with moody shadows, intricate gothic borders, and mystical dark fantasy vibes."
+  },
+  {
+    "id": 87,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Black and White Evolution Chart",
+    "source_url": "https://x.com/ZHO_ZHO_ZHO/status/1965816445008548213",
+    "author": "ZHO_ZHO_ZHO",
+    "author_url": "https://x.com/ZHO_ZHO_ZHO",
+    "images": [
+      {
+        "src": "images/case87/output.png",
+        "alt": "Output result"
+      }
+    ],
+    "prompt": "Generate an evolutionary progression chart in a minimalist black-and-white style, \nshowing the evolution from the earliest apes to humans and finally into a banana."
+  },
+  {
+    "id": 88,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Glass Bottle Souvenir",
+    "source_url": "https://x.com/NanoBanana_labs/status/1967191346017673334",
+    "author": "NanoBanana_labs",
+    "author_url": "https://x.com/NanoBanana_labs",
+    "images": [
+      {
+        "src": "images/case88/output.png",
+        "alt": "Output result"
+      }
+    ],
+    "prompt": "A 1/7 scale commercialized collectible figure of the character from the photo, crafted in a highly realistic style. The figure is placed in a detailed beach environment with sand, seashells, and gentle ocean waves. The entire toy display is enclosed inside a clear souvenir glass bottle, giving it a premium miniature diorama look, with realistic lighting and shadows"
+  },
+  {
+    "id": 89,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Miniature Store",
+    "source_url": "https://x.com/NanoBanana_labs/status/1966791308321910922",
+    "author": "NanoBanana_labs",
+    "author_url": "https://x.com/NanoBanana_labs",
+    "images": [
+      {
+        "src": "images/case89/output.png",
+        "alt": "Output result"
+      }
+    ],
+    "prompt": "Tiny diorama shop for [BRAND]. Roof made of oversized [PRODUCT], big [BRAND] logo sign above the window, vendor handing a [PRODUCT] to a customer, ground covered with many [PRODUCT]. Hand-made polymer-clay look, studio macro photo, soft light, shallow depth of field, vertical 3:4"
+  },
+  {
+    "id": 90,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Become a Vtuber",
+    "source_url": "https://x.com/AI_Kei75/status/1967490141578236329",
+    "author": "AI_Kei75",
+    "author_url": "https://x.com/AI_Kei75",
+    "images": [
+      {
+        "src": "images/case90/input.png",
+        "alt": "Input image"
+      },
+      {
+        "src": "images/case90/output.png",
+        "alt": "Output result"
+      }
+    ],
+    "prompt": "Create a fictional Vtuber and their streaming screen using the original image.\nThe Vtuber's hairstyle and clothing will be faithfully reproduced from the original image.\nThe Vtuber image will be 2.5D-like, so it is not necessary to perfectly reproduce the style of the original image. A moderate sense of three-dimensionality is also necessary.\nThe Vtuber's facial expression and pose may be changed from the original image. Have the Vtuber hold a game controller.\nPlace only the Vtuber's upper body in the bottom right of the screen. Place the streaming screen of the game being played in the center of the screen. Place the chat screen on the left side of the screen.\nThe screen ratio is set to a larger size for the game screen, and the upper half of the Vtuber's body is displayed smaller.\nThe background of the original image is completely ignored, as well as the original image pose.\nAdd a fictional streaming platform and browser UI to the top and bottom of the screen.\nThe aspect ratio of the generated image is independent of that of the original image."
+  },
+  {
+    "id": 91,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Train Station Movie Poster",
+    "source_url": "https://x.com/AI_Kei75/status/1967498630467625127",
+    "author": "AI_Kei75",
+    "author_url": "https://x.com/AI_Kei75",
+    "images": [
+      {
+        "src": "images/case91/input.png",
+        "alt": "Input image"
+      },
+      {
+        "src": "images/case91/output.png",
+        "alt": "Output result"
+      }
+    ],
+    "prompt": "Create a movie poster using the original image. The genre of the movie will be determined based on the atmosphere of the original image.\nRegardless of whether the original image is anime or live-action, the style and character design of the original image will be maintained as perfectly as possible. However, poses and expressions may be changed to match the poster design. Other people and objects may also be added at this time.\nThe final generated image will be photorealistic. This does not apply to the poster design, as it will be based on the original image.\nThe scenery of the underground passage of a Japanese station where the poster is posted will be recreated in a realistic image. People passing through the underground passage will be added.\nThe reflection of the poster is angled to make it look more realistic."
+  },
+  {
+    "id": 92,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Movie Lounge",
+    "source_url": "https://x.com/tokyo_Valentine/status/1968509703018922082",
+    "author": "tokyo_Valentine",
+    "author_url": "https://x.com/tokyo_Valentine",
+    "images": [
+      {
+        "src": "images/case92/input.jpg",
+        "alt": "Input image"
+      },
+      {
+        "src": "images/case92/output.jpg",
+        "alt": "Output result"
+      }
+    ],
+    "prompt": "Illustration Processing:\nThe background is removed and the characters are turned into figurines and merchandise.\nTheme / Overview:\nA photorealistic movie theater lounge. A special event-themed space, set in a popcorn stand, is decorated with the world of the characters.\n\nLocation:\nA spacious popcorn stand in a large movie theater.\nThere is a cash register, with a popcorn machine inside.\nThere is a drink stand with a salesperson behind the counter.\nAbove the register are countless posters of showing movies.\n\nCharacters / Production:\nA character cosplayer is placed in the center of the screen.\nMerchandise such as figurines and acrylic stands are displayed on shelves.\nGiant stuffed animals and signboards are displayed realistically.\nA movie photo booth is set up and decorated with character designs.\n\nPlaces where characters are reflected:\nMovie posters currently being screened.\nPop-up advertisements for the collaboration menu.\nDrink cups and packaging.\nPopcorn buckets.\nLarge LED LCD panel.\n\nDesign / Advertising:\nCharacter illustrations are reflected on each poster in the lounge.\nVivid visuals of the collaboration food and drinks are displayed.\nAnimations and character footage are projected onto LED panels.\n\nCamera Angle:\nComposed from the front.\nEmphasis on the entire popcorn stand.\nA cosplayer is placed in the center, with merchandise and advertisements reflected around them.\nA slightly lower angle captures the LED panels and posters impressively.\n\nQuality / Atmosphere:\nPhotorealistic and detailed depiction.\nAn urban, realistic glossy feel, creating a cinema-like atmosphere with an event-like feel.\nResolution is 4K, aspect ratio is 4:3."
+  },
+  {
+    "id": 93,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Slice Object with Cartoon Explosion Effect",
+    "source_url": "https://x.com/Arminn_Ai/status/1968375201739177984",
+    "author": "Arminn_Ai",
+    "author_url": "https://x.com/Arminn_Ai",
+    "images": [
+      {
+        "src": "images/case93/case.jpg",
+        "alt": "Case image"
+      }
+    ],
+    "prompt": "cut cleanly THE [OBJECT] in half across the middle, the top and bottom halves slightly separated and floating apart.  \nBetween the halves, instead of the natural inside, there is a stylized cartoon nuclear explosion effect: a central vertical column of glowing yellow-orange bubble smoke, with a wide horizontal shockwave ring of round bubbly clouds spreading to the sides, fiery glowing highlights above and below the shockwave, creating the impression of intense heat and energy\nThe outside of the [OBJECT] remains photorealistic with detailed texture and lighting, while the inner effect is highly graphic and playful, giving a striking contrast between realism and cartoon. Studio lighting, centered composition"
+  },
+  {
+    "id": 94,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Character-Themed Train",
+    "source_url": "https://x.com/tokyo_Valentine/status/1968419694920028552",
+    "author": "tokyo_Valentine",
+    "author_url": "https://x.com/tokyo_Valentine",
+    "images": [
+      {
+        "src": "images/case94/output.jpg",
+        "alt": "Output result"
+      }
+    ],
+    "prompt": "Illustration Processing:\nThe background is erased and characters are turned into figurines and merchandise.\nTheme / Overview:\nA photorealistic Tokyo train interior. The entire car is decorated with character advertisements and merchandise, creating a special space tailored for a collaboration event.\nCharacters / Production:\nSeveral character cosplayers are standing in the foreground of the screen.\nLife-size panels and life-size figures are displayed in the center and back of the train.\n100cm character figures are on display.\nMany character stuffed toys are lined up in empty seats.\nAdvertising / Display:\nCharacter illustrations are reflected in advertisements on the straps.\nCharacter illustrations are displayed on poster advertisements inside the train.\nCharacter illustrations and animations are displayed on additional LED displays installed inside the train.\nIllustration Processing:\nThe background is erased and characters are turned into figurines and merchandise.\nNear-life-size figures, 100cm figures, deformed figures, and stuffed toys are realistically depicted.\nCamera Angle:\nA frontal composition emphasizes the bustling atmosphere inside the train.\nA large shot of a cosplayer in the foreground, with figures, panels, and stuffed animals in the background.\nA low angle captures the strap advertisements and LED displays impressively.\nQuality / Atmosphere:\nPhotorealistic and detailed depiction.\nAn urban, realistic glossy feel.\nResolution is 4K, aspect ratio is 4:3."
+  },
+  {
+    "id": 95,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Custom Theme Park",
+    "source_url": "https://x.com/AI_Kei75/status/1968188091237372043",
+    "author": "AI_Kei75",
+    "author_url": "https://x.com/AI_Kei75",
+    "images": [
+      {
+        "src": "images/case95/input.jpg",
+        "alt": "Input image"
+      },
+      {
+        "src": "images/case95/output.jpg",
+        "alt": "Output result"
+      }
+    ],
+    "prompt": "Generates a photorealistic theme park image based on the original image.\nThe theme park and the people enjoying it are depicted in an extremely photorealistic style. Daytime. Sunny.\nThe color scheme and design are extracted from the original image and applied to the color scheme and design of various facilities.\nVehicles and buildings based on the original image, mascot costumes that are a distorted version of the original image, and signs with the original image printed on them are placed within the image.\nThe mascot costume design should use the original image as a motif, but be moderately distorted to create a photorealistic look.\nThe sizes of the people and mascot costumes must not be unrealistic.\nEven if the original image is anime-style, the final image must be a photorealistic theme park. Be sure to follow these rules."
+  },
+  {
+    "id": 96,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Create Constellation Image",
+    "source_url": "https://x.com/AI_Kei75/status/1968181164243562665",
+    "author": "AI_Kei75",
+    "author_url": "https://x.com/AI_Kei75",
+    "images": [
+      {
+        "src": "images/case96/input.jpg",
+        "alt": "Input image"
+      },
+      {
+        "src": "images/case96/output.jpg",
+        "alt": "Output result"
+      }
+    ],
+    "prompt": "Create an image depicting fictional constellations using the original image as a reference.\n- A photorealistic starry sky. This is maintained even if the original image is anime-style.\n- People, animals, and objects extracted from the original image are placed transparently against the starry sky background. In this case, the extracted target should be a single motif that is the main theme. Also, only one image should be placed.\n- The character design, style, and taste of the original image are faithfully reproduced. The background of the original image can be ignored.\n- An imaginary constellation is created based on the placed motif. This constellation is made up of approximately 5 to 10 stars.\n- The pose of the original image is analyzed, and the stars belonging to the constellation are appropriately positioned in distinctive parts.\n- The stars belonging to the constellation are highlighted, and the stars are connected with glowing lines."
+  },
+  {
+    "id": 97,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Turn Image into Phone Wallpaper",
+    "source_url": "https://x.com/ZHO_ZHO_ZHO/status/1967915300063695300",
+    "author": "ZHO_ZHO_ZHO",
+    "author_url": "https://x.com/ZHO_ZHO_ZHO",
+    "images": [
+      {
+        "src": "images/case97/case.jpg",
+        "alt": "Case image"
+      }
+    ],
+    "prompt": "Transform the image into an iPhone lock screen wallpaper effect. The phone’s time (01:16), date (Sunday, September 16), and status bar details (battery, signal, etc.) appear overlaid on the image, with flashlight and camera icons at the bottom. The original picture is adapted to fit the elongated smartphone screen composition. The phone is placed against a background in the same color scheme."
+  },
+  {
+    "id": 98,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Make a Movie Poster",
+    "source_url": "https://x.com/ZHO_ZHO_ZHO/status/1967915300063695300",
+    "author": "aiehon_aya",
+    "author_url": "https://x.com/aiehon_aya",
+    "images": [
+      {
+        "src": "images/case98/output.jpg",
+        "alt": "Output result"
+      }
+    ],
+    "prompt": "Analyze the uploaded photo and detect the subject, mood, and atmosphere.  \nAutomatically classify the photo into a suitable movie genre (romance, action, mystery, horror, etc.).  \n\nBased on the detected genre and mood, generate all the following elements in English:  \n- A cinematic movie title (impactful, authentic to the genre).  \n- A short tagline or catchphrase (1–2 lines, dramatic or emotional).  \n- A credit block at the bottom (with fake names for director, producer, music, etc., styled like real movie posters).  \n- A release note such as “COMING SOON” or “In Theaters 2025.”  \n\nOverlay these elements on the image in a movie-poster style layout:  \n- Place the title prominently in the center or lower third.  \n- Place the tagline above or below the title.  \n- Add a credit block at the bottom in small text.  \n- Add the release note at the bottom center.  \n\nFinally, add the starring section at the bottom, always formatted as:  \n“Starring: ”  \n\nTypography should be bold, dramatic, and genre-appropriate.  \nThe final result must look like a genuine movie poster ready for theaters, with all elements harmonized to the photo’s mood."
+  },
+  {
+    "id": 99,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Turn X Account into Floppy Disk",
+    "source_url": "https://x.com/icreatelife/status/1968020098515636635",
+    "author": "icreatelife",
+    "author_url": "https://x.com/icreatelife",
+    "images": [
+      {
+        "src": "images/case99/output.jpg",
+        "alt": "Output result"
+      }
+    ],
+    "prompt": "Make my X account into a floppy disk in the 90s"
+  },
+  {
+    "id": 100,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Make Reference Image Object Transparent",
+    "source_url": "https://x.com/icreatelife/status/1967759082544332817",
+    "author": "icreatelife",
+    "author_url": "https://x.com/icreatelife",
+    "images": [
+      {
+        "src": "images/case100/input.jpg",
+        "alt": "Input image"
+      },
+      {
+        "src": "images/case100/output.jpg",
+        "alt": "Output result"
+      }
+    ],
+    "prompt": "Make this object transparent."
+  },
+  {
+    "id": 101,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Fisheye Peephole Illustration",
+    "source_url": "https://x.com/emakiscroll/status/1970322227729191013",
+    "author": "emakiscroll",
+    "author_url": "https://x.com/emakiscroll",
+    "images": [
+      {
+        "src": "images/case101/input.jpg",
+        "alt": "Input image"
+      },
+      {
+        "src": "images/case101/output.jpg",
+        "alt": "Output result"
+      }
+    ],
+    "prompt": "ultra-detailed anime illustration, fisheye lens peephole perspective, circular distorted view as if looking through a door peephole, warped wide-angle effect with curved edges, darkened vignette around the circular\nframe, two people leaning their faces close to the peephole trying to peek through, both with mischievous playful smiles, exaggerated perspective distortion making their features appear larger and curved, faces\napproaching the peephole lens, hallway or room interior bent by the lens effect, slightly blurry edges mimicking actual peephole optics, playful atmosphere, 8k resolution"
+  },
+  {
+    "id": 102,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Superhero Interior Design",
+    "source_url": "https://x.com/IqraSaifiii/status/1969868863522423034",
+    "author": "IqraSaifiii",
+    "author_url": "https://x.com/IqraSaifiii",
+    "images": [
+      {
+        "src": "images/case102/output.jpg",
+        "alt": "Output result"
+      }
+    ],
+    "prompt": "A hyper-realistic, professional interior design photograph of a modern living room inspired by a [Superhero]. The room has clean lines, a neutral color palette of greys, blacks, and whites, with accents of [Theme Color]. A large, stylized 3D wall sculpture of the [Superhero] dominates the main wall. Subtle thematic details are placed throughout the room, such as framed art prints of blueprints, a floor lamp designed to resemble a specific motif (e.g., a shield or logo), and a side table with a few well-placed props (e.g., a stylized helmet). The furniture is contemporary and minimalist, with a large, comfortable sofa and a low coffee table. Dramatic, focused lighting highlights the main wall sculpture, while warm ambient light from windows and lamps creates an inviting atmosphere. The overall style is sophisticated and elegant, a subtle homage rather than an overt fan-tribute."
+  },
+  {
+    "id": 103,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Custom Claw Machine",
+    "source_url": "https://x.com/googlejapan/status/1969733348852433316",
+    "author": "googlejapan",
+    "author_url": "https://x.com/googlejapan",
+    "images": [
+      {
+        "src": "images/case103/input.jpg",
+        "alt": "Input image"
+      },
+      {
+        "src": "images/case103/output.jpg",
+        "alt": "Output result"
+      }
+    ],
+    "prompt": "Generate an image showing this animal as a simplified and deformed as an anime-like plush toy (made of short-pile, soft-touch polyester knit fabric), with multiple units inside a UFO catcher machine. On either side are additional UFO Catcher machines containing multiple plush toys of different animals, distinct from the main image. The setting is a Japanese game center, with an overall very bright impression. Only the top section of the UFO catcher is painted in vibrant colors. The lower section is painted white. The background is a wall, and the area behind the UFO catcher is quite blurred.　The floor is carpeted. The shooting angle is from the front. Most importantly, absolutely no text or logos should appear in the output."
+  },
+  {
+    "id": 104,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Typography Logo Design",
+    "source_url": "https://x.com/IqraSaifiii/status/1969868863522423034",
+    "author": "aziz4ai",
+    "author_url": "https://x.com/aziz4ai",
+    "images": [
+      {
+        "src": "images/case104/output.jpg",
+        "alt": "Output result"
+      }
+    ],
+    "prompt": "Create a typographic illustration shaped like a {OBJECT}, where the text itself forms the shape — bold and playful lettering style that fills the entire silhouette — letters adapt fluidly to the curves and contours of the object — vibrant and contrasting color palette that fits the theme — background is solid and enhances the focus on the main shape — vector-style, clean, high resolution, poster format, 1:1 aspect ratio."
+  },
+  {
+    "id": 105,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "RPG Character Status UI",
+    "source_url": "https://x.com/AI_Kei75/status/1969358521356742756",
+    "author": "AI_Kei75",
+    "author_url": "https://x.com/AI_Kei75",
+    "images": [
+      {
+        "src": "images/case105/input.jpg",
+        "alt": "Input image"
+      },
+      {
+        "src": "images/case105/output.jpg",
+        "alt": "Output result"
+      }
+    ],
+    "prompt": "Use the character in the original image to create a character status screen for an RPG game.\nKeep the character design and style from the original image, but change the costume to one from a fantasy RPG. Also, change the pose to suit the situation.\nDisplay the character from the original image and the status screen side by side.\nThe status screen will list various parameters, skills, icons, etc.\nThe background should be a fantasy background that matches the style of the original image.\nThe status screen should be rich and stylish, like a game from 2025."
+  },
+  {
+    "id": 106,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Convert Text Diagram to Pictograms",
+    "source_url": "https://x.com/nobisiro_2023/status/1968677481486914022",
+    "author": "nobisiro_2023",
+    "author_url": "https://x.com/nobisiro_2023",
+    "images": [
+      {
+        "src": "images/case106/input.jpg",
+        "alt": "Input image"
+      },
+      {
+        "src": "images/case106/output.jpg",
+        "alt": "Output result"
+      }
+    ],
+    "prompt": "Convert this explanatory diagram into pictograms."
+  },
+  {
+    "id": 107,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Drawing on a Pen Display",
+    "source_url": "https://x.com/AI_Kei75/status/1968607362576708042",
+    "author": "AI_Kei75",
+    "author_url": "https://x.com/AI_Kei75",
+    "images": [
+      {
+        "src": "images/case107/input.jpg",
+        "alt": "Input image"
+      },
+      {
+        "src": "images/case107/output.jpg",
+        "alt": "Output result"
+      }
+    ],
+    "prompt": "Photorealistic pen tablet screen. Realistic first-person hand holding the pen tablet and pen.\nThe original image is reproduced on the pen tablet in an unfinished state. The line art has been extracted from the original image. Portions of the line art have been colored with the same coloring as the original image. Unfinished coloring. Must not be monochrome. About 70% of the coloring is done.\nClose-up. The pen tip is touching the tablet screen."
+  },
+  {
+    "id": 108,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Create LINE Stamp Image",
+    "source_url": "https://x.com/emakiscroll/status/1969959850676253016",
+    "author": "emakiscroll",
+    "author_url": "https://x.com/emakiscroll",
+    "images": [
+      {
+        "src": "images/case108/input1.jpg",
+        "alt": "Expression reference"
+      },
+      {
+        "src": "images/case108/input2.jpg",
+        "alt": "Character reference"
+      },
+      {
+        "src": "images/case108/output.jpg",
+        "alt": "Output result"
+      }
+    ],
+    "prompt": "Character sheet, facial expressions, joy, anger, sadness, happiness"
+  },
+  {
+    "id": 109,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Therapy for Childhood Self",
+    "source_url": "https://x.com/samann_ai/status/1969743981157265867",
+    "author": "samann_ai",
+    "author_url": "https://x.com/samann_ai",
+    "images": [
+      {
+        "src": "images/case109/output.jpg",
+        "alt": "Output result"
+      }
+    ],
+    "prompt": "Photorealistic minimalist therapy room; light walls, grey sofa, wooden coffee table with a tissue box, notebook and a glass of water, simple frame and floor lamp, soft natural daylight. The same person at two ages sits side-by-side: adult on the left speaking with open hands; child on the right listening with head slightly down. Both wear matching [OUTFIT] (same color & style). Clean studio vibe, centered composition, shallow depth of field, 50mm look, 4K, vertical 3:4. No extra people, no text, no watermark."
+  },
+  {
+    "id": 110,
+    "section": "🖼️ Nano Banana Examples",
+    "title": "Pixar-Style Portrait",
+    "source_url": "https://x.com/NanoBanana_labs/status/1969824645743587519",
+    "author": "NanoBanana_labs",
+    "author_url": "https://x.com/NanoBanana_labs",
+    "images": [
+      {
+        "src": "images/case110/output.jpg",
+        "alt": "Output result"
+      }
+    ],
+    "prompt": "3D avatar of the young man in the image attached, smiling happily, clean white background, conceptual digital art in Pixar-style, high quality, soft lighting, smooth textures, vibrant colors, realistic proportions with a cartoon touch & studio render look."
+  }
+]
