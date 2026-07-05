@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Awesome Nano Banana Images — Gallery</title>
+<meta name="description" content="Searchable gallery of Nano Banana / Nano Banana Pro prompt examples.">
+<style>
+  :root {
+    --bg: #f7f7f5;
+    --surface: #ffffff;
+    --border: #e3e2df;
+    --text: #1c1c1a;
+    --text-muted: #6b6a66;
+    --accent: #d97706;
+    --accent-soft: #fef3e8;
+    --code-bg: #f2f1ee;
+    --shadow: 0 1px 2px rgba(0,0,0,0.04), 0 1px 8px rgba(0,0,0,0.04);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #171614;
+      --surface: #211f1c;
+      --border: #38352f;
+      --text: #ece9e2;
+      --text-muted: #a29e93;
+      --accent: #f0a94e;
+      --accent-soft: #3a2c14;
+      --code-bg: #29261f;
+      --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 1px 8px rgba(0,0,0,0.3);
+    }
+  }
+  :root[data-theme="light"] {
+    --bg: #f7f7f5; --surface: #ffffff; --border: #e3e2df; --text: #1c1c1a;
+    --text-muted: #6b6a66; --accent: #d97706; --accent-soft: #fef3e8;
+    --code-bg: #f2f1ee; --shadow: 0 1px 2px rgba(0,0,0,0.04), 0 1px 8px rgba(0,0,0,0.04);
+  }
+  :root[data-theme="dark"] {
+    --bg: #171614; --surface: #211f1c; --border: #38352f; --text: #ece9e2;
+    --text-muted: #a29e93; --accent: #f0a94e; --accent-soft: #3a2c14;
+    --code-bg: #29261f; --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 1px 8px rgba(0,0,0,0.3);
+  }
+
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    overflow-x: hidden;
+  }
+
+  header {
+    padding: 28px 24px 18px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  header h1 {
+    font-size: 1.6rem;
+    margin: 0 0 4px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  header p {
+    color: var(--text-muted);
+    margin: 0;
+    font-size: 0.92rem;
+  }
+
+  .controls {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    background: var(--bg);
+    padding: 12px 24px 16px;
+    border-bottom: 1px solid var(--border);
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  .controls-inner {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+  }
+  input[type="search"] {
+    flex: 1 1 240px;
+    padding: 9px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    font-size: 0.95rem;
+  }
+  input[type="search"]:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+  select {
+    padding: 9px 10px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    font-size: 0.9rem;
+  }
+  .count { color: var(--text-muted); font-size: 0.85rem; white-space: nowrap; }
+
+  main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 24px 60px;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 18px;
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    display: flex;
+    flex-direction: column;
+  }
+  .card-images {
+    display: flex;
+    overflow-x: auto;
+    gap: 4px;
+    background: var(--code-bg);
+    padding: 4px;
+  }
+  .card-images img {
+    height: 150px;
+    width: auto;
+    flex: 0 0 auto;
+    border-radius: 6px;
+    object-fit: cover;
+    background: var(--border);
+  }
+  .card-body {
+    padding: 12px 14px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    flex: 1;
+  }
+  .card-title {
+    font-size: 0.98rem;
+    font-weight: 600;
+    margin: 0;
+    line-height: 1.3;
+  }
+  .card-title a { color: var(--text); text-decoration: none; }
+  .card-title a:hover { color: var(--accent); }
+  .card-meta {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .card-meta a { color: var(--text-muted); }
+  .badge {
+    display: inline-block;
+    background: var(--accent-soft);
+    color: var(--accent);
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 0.72rem;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  details.prompt {
+    margin-top: 4px;
+    font-size: 0.85rem;
+  }
+  details.prompt summary {
+    cursor: pointer;
+    color: var(--accent);
+    font-weight: 600;
+    user-select: none;
+  }
+  details.prompt pre {
+    white-space: pre-wrap;
+    word-break: break-word;
+    background: var(--code-bg);
+    padding: 8px 10px;
+    border-radius: 8px;
+    margin: 8px 0 0;
+    max-height: 220px;
+    overflow-y: auto;
+    font-size: 0.78rem;
+    line-height: 1.4;
+  }
+  .no-prompt {
+    color: var(--text-muted);
+    font-style: italic;
+    font-size: 0.8rem;
+  }
+
+  .empty-state {
+    text-align: center;
+    color: var(--text-muted);
+    padding: 60px 20px;
+  }
+
+  ::-webkit-scrollbar { height: 8px; width: 8px; }
+  ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 8px; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🍌 Awesome Nano Banana Images — Gallery</h1>
+  <p>Browse and search the curated Nano Banana / Nano Banana Pro prompt examples from the README. Click a prompt to expand it.</p>
+</header>
+
+<div class="controls">
+  <div class="controls-inner">
+    <input type="search" id="search" placeholder="Search title, author, or prompt text…" aria-label="Search examples">
+    <select id="section-filter" aria-label="Filter by section">
+      <option value="">All sections</option>
+    </select>
+    <span class="count" id="count"></span>
+  </div>
+</div>
+
+<main>
+  <div class="grid" id="grid"></div>
+  <div class="empty-state" id="empty" hidden>No examples match your search.</div>
+</main>
+
+<script>
+async function main() {
+  const res = await fetch('gallery/data.json');
+  const data = await res.json();
+
+  const grid = document.getElementById('grid');
+  const empty = document.getElementById('empty');
+  const searchInput = document.getElementById('search');
+  const sectionFilter = document.getElementById('section-filter');
+  const countEl = document.getElementById('count');
+
+  const sections = [...new Set(data.map(e => e.section))];
+  for (const s of sections) {
+    const opt = document.createElement('option');
+    opt.value = s;
+    opt.textContent = s;
+    sectionFilter.appendChild(opt);
+  }
+
+  function escapeHtml(str) {
+    return str.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  }
+
+  function render(items) {
+    grid.innerHTML = '';
+    empty.hidden = items.length > 0;
+    countEl.textContent = `${items.length} of ${data.length} examples`;
+
+    const frag = document.createDocumentFragment();
+    items.forEach((e, idx) => {
+      const card = document.createElement('div');
+      card.className = 'card';
+
+      const imagesHtml = e.images.map(im =>
+        `<img src="${encodeURI(im.src)}" alt="${escapeHtml(im.alt || e.title)}" loading="lazy">`
+      ).join('');
+
+      const promptHtml = e.prompt
+        ? `<details class="prompt"><summary>Show prompt</summary><pre>${escapeHtml(e.prompt)}</pre></details>`
+        : `<div class="no-prompt">No prompt text extracted</div>`;
+
+      const titleHtml = e.source_url
+        ? `<a href="${escapeHtml(e.source_url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(e.title)}</a>`
+        : escapeHtml(e.title);
+
+      card.innerHTML = `
+        <div class="card-images">${imagesHtml}</div>
+        <div class="card-body">
+          <div class="card-meta"><span class="badge">${escapeHtml(e.section.replace(/^\S+\s*/, ''))}</span><span>#${e.id}</span></div>
+          <p class="card-title">${titleHtml}</p>
+          <div class="card-meta">
+            <a href="${escapeHtml(e.author_url || '#')}" target="_blank" rel="noopener noreferrer">by @${escapeHtml(e.author)}</a>
+          </div>
+          ${promptHtml}
+        </div>
+      `;
+      frag.appendChild(card);
+    });
+    grid.appendChild(frag);
+  }
+
+  function applyFilters() {
+    const q = searchInput.value.trim().toLowerCase();
+    const section = sectionFilter.value;
+    const filtered = data.filter(e => {
+      if (section && e.section !== section) return false;
+      if (!q) return true;
+      return (
+        e.title.toLowerCase().includes(q) ||
+        e.author.toLowerCase().includes(q) ||
+        e.prompt.toLowerCase().includes(q)
+      );
+    });
+    render(filtered);
+  }
+
+  searchInput.addEventListener('input', applyFilters);
+  sectionFilter.addEventListener('change', applyFilters);
+
+  render(data);
+}
+
+main().catch(err => {
+  document.getElementById('grid').innerHTML =
+    `<p style="color:#b45309">Failed to load gallery data: ${err.message}. If you opened this file directly, serve it over HTTP (e.g. <code>python3 -m http.server</code>) so the browser can fetch gallery/data.json.</p>`;
+});
+</script>
+
+</body>
+</html>
